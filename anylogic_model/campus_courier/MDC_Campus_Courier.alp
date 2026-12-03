@@ -45,11 +45,11 @@ public static class Drop {
 // MDC North Campus walkway graph - same nodes / coordinates as the 3D twin
 // (digital_twin_app/public/pedestrians.js) + Building J. Twin units; x right, z down.
 // ===========================================================================
-public final String[] nodeKey = {"b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "ba", "b20", "b33", "e_lake", "ne_lake", "se_lake", "n_lake_mid", "s_lake_e", "s_lake_w", "nw_lake", "sw_lake", "w_lake", "rotunda_junction", "w_lake_junction", "lake_rd_north", "lake_rd_south", "west_crosswalk", "depot_access", "depot_bay", "nw_dock_hub", "n_campus_mid", "n_campus_east", "dock1", "dock2", "dock3", "dock4", "dock5", "dock6"};
-public final String[] nodeName = {"Building 1 Entrance", "Building 2 Entrance", "Building 3 Entrance", "Building 4 Entrance", "Building 5 Entrance", "Building 6 Entrance", "Building 7 Entrance", "Building 8 Entrance", "Building 9 Entrance", "Building A Entrance", "Building 20 Entrance", "Building 33 Entrance", "East Lake Promenade", "Northeast Lake Plaza", "Southeast Lake Plaza", "North Lake Promenade", "South Lake East Promenade", "South Lake West Promenade", "Northwest Lake Plaza", "Southwest Lake Plaza", "West Lake Promenade", "Rotunda Crosswalk", "West Walkway Hub", "Lake Rd North Crosswalk", "Lake Rd South Crosswalk", "West Campus Promenade", "Depot Sidewalk Access", "Central Depot Loading Bay", "NW AMR Docking Hub", "North Campus Mid Connector", "North Campus East Connector", "Bay 1: AMR-01 Dock", "Bay 2: AMR-02 Dock", "Bay 3: AMR-03 Dock", "Bay 4: AMR-04 Dock", "Bay 5: AMR-05 Dock", "Bay 6: AMR-06 Dock"};
-public final double[] nodeTx = {5.229, 2.395, 1.399, 4.377, -1.085, 2.475, -0.995, 2.290, -4.463, -3.787, 0.277, 6.686, 2.250, 2.250, 2.250, 0.000, 0.800, -1.620, -2.200, -2.200, -2.200, 2.300, -2.800, -3.500, -3.300, -4.000, -5.600, -7.580, -5.800, 0.280, 2.950, -4.507, -4.478, -7.164, -7.256, -6.061, -5.941};
-public final double[] nodeTz = {-0.075, 3.711, -1.493, -5.445, 3.751, -3.450, -1.373, -8.471, -2.576, 0.109, -6.975, -8.487, 0.000, -1.250, 1.250, -1.250, 1.250, 1.250, -1.250, 1.250, 0.000, -1.800, -1.250, -1.800, 0.600, -1.000, -0.180, -0.178, -7.100, -5.800, -5.800, -7.496, -8.413, -8.540, -7.631, -7.644, -8.512};
-public final int[][] edgeList = {{0, 12}, {1, 14}, {1, 16}, {2, 13}, {2, 15}, {2, 21}, {3, 21}, {3, 30}, {4, 17}, {4, 19}, {5, 21}, {5, 29}, {5, 30}, {6, 15}, {6, 18}, {6, 22}, {7, 10}, {7, 30}, {8, 23}, {8, 25}, {9, 24}, {9, 25}, {9, 26}, {10, 29}, {11, 30}, {12, 13}, {12, 14}, {13, 15}, {13, 21}, {14, 16}, {15, 18}, {16, 17}, {17, 19}, {18, 20}, {18, 22}, {19, 20}, {19, 24}, {20, 22}, {22, 23}, {23, 25}, {23, 28}, {24, 25}, {24, 26}, {25, 26}, {26, 27}, {26, 28}, {28, 29}, {28, 31}, {28, 32}, {28, 33}, {28, 34}, {28, 35}, {28, 36}, {29, 30}};
+public final String[] nodeKey = {"b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "ba", "b20", "b33", "e_lake", "ne_lake", "se_lake", "n_lake_mid", "s_lake_e", "s_lake_w", "nw_lake", "sw_lake", "w_lake", "rotunda_junction", "w_lake_junction", "lake_rd_north", "lake_rd_south", "west_crosswalk", "depot_access", "depot_bay", "nw_dock_hub", "n_campus_mid", "n_campus_east", "dock1", "dock2", "dock3", "dock4", "dock5", "dock6", "wp_1", "wp_2", "wp_3", "wp_4", "wp_5", "wp_6", "wp_7", "wp_8", "wp_9", "wp_10", "wp_11", "wp_12", "wp_13", "wp_14", "wp_15", "wp_16", "wp_17", "wp_18", "wp_19", "wp_20", "wp_21", "wp_22", "wp_23", "wp_24", "wp_25", "wp_26"};
+public final String[] nodeName = {"Building 1 Entrance", "Building 2 Entrance", "Building 3 Entrance", "Building 4 Entrance", "Building 5 Entrance", "Building 6 Entrance", "Building 7 Entrance", "Building 8 Entrance", "Building 9 Entrance", "Building A Entrance", "Building 20 Entrance", "Building 33 Entrance", "East Lake Promenade", "Northeast Lake Plaza", "Southeast Lake Plaza", "North Lake Promenade", "South Lake East Promenade", "South Lake West Promenade", "Northwest Lake Plaza", "Southwest Lake Plaza", "West Lake Promenade", "Rotunda Crosswalk", "West Walkway Hub", "Lake Rd North Crosswalk", "Lake Rd South Crosswalk", "West Campus Promenade", "Depot Sidewalk Access", "Central Depot Loading Bay", "NW AMR Docking Hub", "North Campus Mid Connector", "North Campus East Connector", "Bay 1: AMR-01 Dock", "Bay 2: AMR-02 Dock", "Bay 3: AMR-03 Dock", "Bay 4: AMR-04 Dock", "Bay 5: AMR-05 Dock", "Bay 6: AMR-06 Dock", "Sidewalk Waypoint 1", "Sidewalk Waypoint 2", "Sidewalk Waypoint 3", "Sidewalk Waypoint 4", "Sidewalk Waypoint 5", "Sidewalk Waypoint 6", "Sidewalk Waypoint 7", "Sidewalk Waypoint 8", "Sidewalk Waypoint 9", "Sidewalk Waypoint 10", "Sidewalk Waypoint 11", "Sidewalk Waypoint 12", "Sidewalk Waypoint 13", "Sidewalk Waypoint 14", "Sidewalk Waypoint 15", "Sidewalk Waypoint 16", "Sidewalk Waypoint 17", "Sidewalk Waypoint 18", "Sidewalk Waypoint 19", "Sidewalk Waypoint 20", "Sidewalk Waypoint 21", "Sidewalk Waypoint 22", "Sidewalk Waypoint 23", "Sidewalk Waypoint 24", "Sidewalk Waypoint 25", "Sidewalk Waypoint 26"};
+public final double[] nodeTx = {5.229, 2.395, 1.399, 4.377, -1.085, 2.315, -0.995, 2.290, -4.463, -3.787, 0.277, 6.686, 2.250, 2.250, 2.250, 0.000, 0.800, -1.620, -2.200, -2.200, -2.200, 2.300, -2.800, -3.500, -3.300, -4.000, -5.600, -7.580, -5.800, 0.280, 2.760, -4.507, -4.478, -7.164, -7.256, -6.061, -5.941, 5.250, 4.550, 2.750, 3.150, 3.150, 0.450, 0.350, 3.050, 4.050, 2.250, 2.250, -1.850, -2.150, 2.850, 3.150, 1.450, -0.750, -1.050, 1.850, -4.250, -3.550, -3.850, -4.850, 6.350, -3.850, -4.850};
+public final double[] nodeTz = {-0.075, 3.711, -1.493, -5.445, 3.751, -3.727, -1.373, -8.471, -2.576, 0.109, -6.975, -8.487, 0.000, -1.250, 1.250, -1.250, 1.250, 1.250, -1.250, 1.250, 0.000, -1.800, -1.250, -1.800, 0.600, -1.000, -0.180, -0.178, -7.100, -5.800, -6.129, -7.496, -8.413, -8.540, -7.631, -7.644, -8.512, 0.450, 0.950, 1.050, 3.450, 1.650, 3.550, 1.650, -1.850, -4.650, -4.650, -6.150, 3.650, 2.250, -3.750, -3.350, -8.850, -9.050, -7.550, -6.250, -3.150, -3.250, -0.550, -0.650, -7.450, -7.050, -7.050};
+public final int[][] edgeList = {{0, 37}, {37, 38}, {38, 39}, {12, 39}, {1, 40}, {40, 41}, {14, 41}, {1, 42}, {42, 43}, {16, 43}, {2, 13}, {2, 15}, {2, 21}, {3, 44}, {21, 44}, {3, 45}, {45, 46}, {46, 47}, {30, 47}, {4, 48}, {48, 49}, {17, 49}, {19, 48}, {5, 50}, {50, 51}, {44, 51}, {5, 29}, {5, 47}, {6, 15}, {6, 18}, {6, 22}, {7, 52}, {52, 53}, {53, 54}, {10, 54}, {54, 55}, {30, 55}, {8, 56}, {56, 57}, {23, 57}, {23, 25}, {9, 24}, {9, 25}, {9, 58}, {58, 59}, {26, 59}, {10, 29}, {11, 60}, {45, 60}, {12, 13}, {12, 14}, {13, 15}, {13, 21}, {14, 16}, {15, 18}, {16, 17}, {17, 19}, {18, 20}, {18, 22}, {19, 20}, {19, 24}, {20, 22}, {22, 23}, {23, 61}, {28, 61}, {24, 25}, {24, 58}, {25, 26}, {26, 27}, {26, 62}, {28, 62}, {28, 29}, {28, 31}, {28, 32}, {28, 33}, {28, 34}, {28, 35}, {28, 36}, {29, 30}};
 public final String[] buildingKeys = {"b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "ba", "b20", "b33"};
 public final String[] buildingLabel = {"Bldg 1 - Admin & Library", "Bldg 2 - Academic South", "Bldg 3 - Academic North", "Bldg 4 - Science & Tech", "Bldg 5 - Student Center", "Bldg 6 - Rotunda", "Bldg 7 - Business Annex", "Bldg 8 - Student Services", "Bldg 9 - West Academic", "Bldg A - Science", "Bldg 20 - Annex 20", "Bldg 33 - Annex 33"};
 
@@ -3380,9 +3380,16 @@ sb.append("{\"source\":\"AnyLogic\",\"simTime\":").append(f1(time()))
 for (int i = 0; i < rovers.size(); i++) {
     Rover r = rovers.get(i);
     if (i > 0) sb.append(",");
+    double rtx = r.posX / metersPerTwinUnit;
+    double rtz = r.posY / metersPerTwinUnit;
+    if (r.isTraveling()) {
+        // Keep-right sidewalk lane (+0.045 twin units right of travel direction)
+        rtx += -Math.cos(r.headingRad) * 0.045;
+        rtz +=  Math.sin(r.headingRad) * 0.045;
+    }
     sb.append(String.format(java.util.Locale.US,
         "{\"id\":\"%s\",\"x\":%.3f,\"y\":0.05,\"z\":%.3f,\"heading\":%.4f,\"battery\":%.1f,\"speed\":%.2f,\"status\":\"%s\",\"cargo\":%d,\"slots\":%d}",
-        r.roverName, r.posX / metersPerTwinUnit, r.posY / metersPerTwinUnit, r.headingRad, r.battery,
+        r.roverName, rtx, rtz, r.headingRad, r.battery,
         r.speedNow, r.phase, r.cargo.size(), r.cargoSlots()));
 }
 for (int i = 0; i < drones.size(); i++) {
@@ -3399,8 +3406,21 @@ for (int i = 0; i < walkers.size(); i++) {
     if (!w.active) continue;
     if (!first) sb.append(",");
     first = false;
-    sb.append(String.format(java.util.Locale.US, "{\"id\":\"ped-%d\",\"x\":%.3f,\"z\":%.3f}", i + 1,
-        w.posX / metersPerTwinUnit, w.posY / metersPerTwinUnit));
+    double wtx = w.posX / metersPerTwinUnit;
+    double wtz = w.posY / metersPerTwinUnit;
+    if (w.edgeFrom >= 0 && w.edgeTo >= 0 && w.edgeFrom < nodeX.length && w.edgeTo < nodeX.length) {
+        double wdx = nodeX[w.edgeTo] - nodeX[w.edgeFrom];
+        double wdy = nodeY[w.edgeTo] - nodeY[w.edgeFrom];
+        double wl = Math.hypot(wdx, wdy);
+        if (wl > 1e-6) {
+            double wh = Math.atan2(wdx, wdy);
+            // Outer pedestrian sidewalk strip (+0.095..+0.125 twin units right of travel direction)
+            double laneOff = 0.095 + (i % 3) * 0.015;
+            wtx += -Math.cos(wh) * laneOff;
+            wtz +=  Math.sin(wh) * laneOff;
+        }
+    }
+    sb.append(String.format(java.util.Locale.US, "{\"id\":\"ped-%d\",\"x\":%.3f,\"z\":%.3f}", i + 1, wtx, wtz));
 }
 sb.append("]}");
 postToTwin(sb.toString(), twinUrl);]]></Body>
@@ -10738,6 +10758,37 @@ void move(double dt) {
         double dx = main.nodeX[target] - posX, dy = main.nodeY[target] - posY;
         double d = Math.hypot(dx, dy);
         if (d > 1e-6) headingRad = Math.atan2(dx, dy);       // 3D twin: heading 0 faces +z
+        // Safe following-distance yielding behind same-direction AMRs & nearby pedestrians
+        if (d > 1e-6) {
+            double ux = dx / d, uy = dy / d;
+            for (int ri = 0; ri < main.rovers.size(); ri++) {
+                Rover other = main.rovers.get(ri);
+                if (other == this || !other.isTraveling()) continue;
+                double ox = other.posX - posX, oy = other.posY - posY;
+                double ahead = ox * ux + oy * uy;
+                double lat = Math.abs(ox * (-uy) + oy * ux);
+                double sameDir = Math.sin(headingRad) * Math.sin(other.headingRad)
+                               + Math.cos(headingRad) * Math.cos(other.headingRad);
+                if (sameDir > 0.5 && lat < 2.0 && ((ahead > 0.05 && ahead < 4.5) || (Math.abs(ahead) <= 0.05 && roverName.compareTo(other.roverName) > 0))) {
+                    if (ahead < 2.4) { f = 0.0; break; }
+                    f = Math.min(f, (ahead - 2.4) / 2.1);
+                }
+            }
+            if (f > 0.35) {
+                for (int wi = 0; wi < main.walkers.size(); wi++) {
+                    Walker w = main.walkers.get(wi);
+                    if (!w.active) continue;
+                    double wx = w.posX - posX, wy = w.posY - posY;
+                    double ahead = wx * ux + wy * uy;
+                    double lat = Math.abs(wx * (-uy) + wy * ux);
+                    if (ahead > 0.0 && ahead < 2.5 && lat < 1.2) {
+                        f = Math.min(f, 0.35);
+                        break;
+                    }
+                }
+            }
+        }
+        if (f <= 1e-6) { speedNow = 0; break; }
         double reach = budget * f;
         if (d <= reach) {
             posX = main.nodeX[target]; posY = main.nodeY[target];
