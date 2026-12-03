@@ -45,13 +45,13 @@ public static class Drop {
 // MDC North Campus walkway graph - same nodes / coordinates as the 3D twin
 // (digital_twin_app/public/pedestrians.js) + Building J. Twin units; x right, z down.
 // ===========================================================================
-public final String[] nodeKey = {"b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "ba", "e_lake", "ne_lake", "se_lake", "n_lake_mid", "s_lake_e", "s_lake_w", "nw_lake", "sw_lake", "w_lake", "rotunda_junction", "w_lake_junction", "lake_rd_north", "lake_rd_south", "west_crosswalk", "depot_access", "depot_bay", "bj"};
-public final String[] nodeName = {"Building 1 Entrance", "Building 2 Entrance", "Building 3 Entrance", "Building 4 Entrance", "Building 5 Entrance", "Building 6 Entrance", "Building 7 Entrance", "Building 8 Entrance", "Building 9 Entrance", "Building A Entrance", "East Lake Promenade", "Northeast Lake Plaza", "Southeast Lake Plaza", "North Lake Promenade", "South Lake East Promenade", "South Lake West Promenade", "Northwest Lake Plaza", "Southwest Lake Plaza", "West Lake Promenade", "Rotunda Crosswalk", "West Walkway Hub", "Lake Rd North Crosswalk", "Lake Rd South Crosswalk", "West Campus Promenade", "Depot Sidewalk Access", "Central Depot Loading Bay", "Building J Entrance (Justice)"};
-public final double[] nodeTx = {2.70, 0.80, -0.25, 2.80, -1.62, 1.92, -2.70, -3.60, -4.10, -4.10, 2.25, 2.25, 2.25, 0.00, 0.80, -1.62, -2.20, -2.20, -2.20, 2.30, -2.80, -3.50, -3.30, -4.00, -4.10, -4.45, -3.05};
-public final double[] nodeTz = {0.00, 1.65, -1.60, -2.20, 1.60, -1.65, -1.60, -1.60, -2.70, 0.50, 0.00, -1.25, 1.25, -1.25, 1.25, 1.25, -1.25, 1.25, 0.00, -1.80, -1.25, -1.80, 0.60, -1.00, 1.50, 2.40, -2.55};
-public final int[][] edgeList = {{0, 10}, {0, 11}, {0, 12}, {1, 12}, {1, 14}, {2, 13}, {2, 16}, {3, 11}, {3, 19}, {4, 15}, {4, 17}, {5, 11}, {5, 19}, {6, 16}, {6, 20}, {7, 20}, {7, 21}, {8, 21}, {8, 23}, {9, 22}, {9, 23}, {9, 24}, {10, 11}, {10, 12}, {11, 13}, {11, 19}, {12, 14}, {13, 16}, {14, 15}, {15, 17}, {16, 18}, {16, 20}, {17, 18}, {17, 22}, {18, 20}, {20, 21}, {20, 26}, {21, 23}, {21, 26}, {22, 23}, {22, 24}, {24, 25}};
-public final String[] buildingKeys = {"b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "ba", "bj"};
-public final String[] buildingLabel = {"Bldg 1 - Administration", "Bldg 2 - Library", "Bldg 3 - MAILROOM", "Bldg 4 - Student Life", "Bldg 5 - Arts", "Bldg 6 - ACCESS", "Bldg 7 - English / Math", "Bldg 8", "Bldg 9", "Bldg A - Science", "Bldg J - Justice"};
+public final String[] nodeKey = {"b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "ba", "b20", "b33", "e_lake", "ne_lake", "se_lake", "n_lake_mid", "s_lake_e", "s_lake_w", "nw_lake", "sw_lake", "w_lake", "rotunda_junction", "w_lake_junction", "lake_rd_north", "lake_rd_south", "west_crosswalk", "depot_access", "depot_bay", "nw_dock_hub", "n_campus_mid", "n_campus_east", "dock1", "dock2", "dock3", "dock4", "dock5", "dock6", "wp_1", "wp_2", "wp_3", "wp_4", "wp_5", "wp_6", "wp_7", "wp_8", "wp_9", "wp_10", "wp_11", "wp_12", "wp_13", "wp_14", "wp_15", "wp_16", "wp_17", "wp_18", "wp_19", "wp_20", "wp_21", "wp_22", "wp_23", "wp_24", "wp_25", "wp_26"};
+public final String[] nodeName = {"Building 1 Entrance", "Building 2 Entrance", "Building 3 Entrance", "Building 4 Entrance", "Building 5 Entrance", "Building 6 Entrance", "Building 7 Entrance", "Building 8 Entrance", "Building 9 Entrance", "Building A Entrance", "Building 20 Entrance", "Building 33 Entrance", "East Lake Promenade", "Northeast Lake Plaza", "Southeast Lake Plaza", "North Lake Promenade", "South Lake East Promenade", "South Lake West Promenade", "Northwest Lake Plaza", "Southwest Lake Plaza", "West Lake Promenade", "Rotunda Crosswalk", "West Walkway Hub", "Lake Rd North Crosswalk", "Lake Rd South Crosswalk", "West Campus Promenade", "Depot Sidewalk Access", "Central Depot Loading Bay", "NW AMR Docking Hub", "North Campus Mid Connector", "North Campus East Connector", "Bay 1: AMR-01 Dock", "Bay 2: AMR-02 Dock", "Bay 3: AMR-03 Dock", "Bay 4: AMR-04 Dock", "Bay 5: AMR-05 Dock", "Bay 6: AMR-06 Dock", "Sidewalk Waypoint 1", "Sidewalk Waypoint 2", "Sidewalk Waypoint 3", "Sidewalk Waypoint 4", "Sidewalk Waypoint 5", "Sidewalk Waypoint 6", "Sidewalk Waypoint 7", "Sidewalk Waypoint 8", "Sidewalk Waypoint 9", "Sidewalk Waypoint 10", "Sidewalk Waypoint 11", "Sidewalk Waypoint 12", "Sidewalk Waypoint 13", "Sidewalk Waypoint 14", "Sidewalk Waypoint 15", "Sidewalk Waypoint 16", "Sidewalk Waypoint 17", "Sidewalk Waypoint 18", "Sidewalk Waypoint 19", "Sidewalk Waypoint 20", "Sidewalk Waypoint 21", "Sidewalk Waypoint 22", "Sidewalk Waypoint 23", "Sidewalk Waypoint 24", "Sidewalk Waypoint 25", "Sidewalk Waypoint 26"};
+public final double[] nodeTx = {5.229, 2.395, 1.399, 4.377, -1.085, 2.315, -0.995, 2.290, -4.463, -3.787, 0.277, 6.686, 2.250, 2.250, 2.250, 0.000, 0.800, -1.620, -2.200, -2.200, -2.200, 2.300, -2.800, -3.500, -3.300, -4.000, -5.600, -7.580, -5.800, 0.280, 2.760, -4.507, -4.478, -7.164, -7.256, -6.061, -5.941, 5.250, 4.550, 2.750, 3.150, 3.150, 0.450, 0.350, 3.050, 4.050, 2.250, 2.250, -1.850, -2.150, 2.850, 3.150, 1.450, -0.750, -1.050, 1.850, -4.250, -3.550, -3.850, -4.850, 6.350, -3.850, -4.850};
+public final double[] nodeTz = {-0.075, 3.711, -1.493, -5.445, 3.751, -3.727, -1.373, -8.471, -2.576, 0.109, -6.975, -8.487, 0.000, -1.250, 1.250, -1.250, 1.250, 1.250, -1.250, 1.250, 0.000, -1.800, -1.250, -1.800, 0.600, -1.000, -0.180, -0.178, -7.100, -5.800, -6.129, -7.496, -8.413, -8.540, -7.631, -7.644, -8.512, 0.450, 0.950, 1.050, 3.450, 1.650, 3.550, 1.650, -1.850, -4.650, -4.650, -6.150, 3.650, 2.250, -3.750, -3.350, -8.850, -9.050, -7.550, -6.250, -3.150, -3.250, -0.550, -0.650, -7.450, -7.050, -7.050};
+public final int[][] edgeList = {{0, 37}, {37, 38}, {38, 39}, {12, 39}, {1, 40}, {40, 41}, {14, 41}, {1, 42}, {42, 43}, {16, 43}, {2, 13}, {2, 15}, {2, 21}, {3, 44}, {21, 44}, {3, 45}, {45, 46}, {46, 47}, {30, 47}, {4, 48}, {48, 49}, {17, 49}, {19, 48}, {5, 50}, {50, 51}, {44, 51}, {5, 29}, {5, 47}, {6, 15}, {6, 18}, {6, 22}, {7, 52}, {52, 53}, {53, 54}, {10, 54}, {54, 55}, {30, 55}, {8, 56}, {56, 57}, {23, 57}, {23, 25}, {9, 24}, {9, 25}, {9, 58}, {58, 59}, {26, 59}, {10, 29}, {11, 60}, {45, 60}, {12, 13}, {12, 14}, {13, 15}, {13, 21}, {14, 16}, {15, 18}, {16, 17}, {17, 19}, {18, 20}, {18, 22}, {19, 20}, {19, 24}, {20, 22}, {22, 23}, {23, 61}, {28, 61}, {24, 25}, {24, 58}, {25, 26}, {26, 27}, {26, 62}, {28, 62}, {28, 29}, {28, 31}, {28, 32}, {28, 33}, {28, 34}, {28, 35}, {28, 36}, {29, 30}};
+public final String[] buildingKeys = {"b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "ba", "b20", "b33"};
+public final String[] buildingLabel = {"Bldg 1 - Admin & Library", "Bldg 2 - Academic South", "Bldg 3 - Academic North", "Bldg 4 - Science & Tech", "Bldg 5 - Student Center", "Bldg 6 - Rotunda", "Bldg 7 - Business Annex", "Bldg 8 - Student Services", "Bldg 9 - West Academic", "Bldg A - Science", "Bldg 20 - Annex 20", "Bldg 33 - Annex 33"};
 
 public double[] nodeX, nodeY;                 // meters
 public double[][] spDist; public int[][] spNext;
@@ -148,8 +148,8 @@ public double avgHoursToLocker() { return totalDelivered == 0 ? 0 : totalHoursTo
 public String f1(double v) { return String.format(java.util.Locale.US, "%.1f", v); }
 
 // ---- drawing helpers (twin units -> canvas pixels)
-public double roverPx(int i) { return i < rovers.size() ? 546.0 + rovers.get(i).posX / metersPerTwinUnit * 110 : -500; }
-public double roverPy(int i) { return i < rovers.size() ? 448.0 + rovers.get(i).posY / metersPerTwinUnit * 110 : -500; }
+public double roverPx(int i) { return i < rovers.size() ? 480.0 + rovers.get(i).posX / metersPerTwinUnit * 34.0 : -500; }
+public double roverPy(int i) { return i < rovers.size() ? 456.0 + rovers.get(i).posY / metersPerTwinUnit * 34.0 : -500; }
 public String roverLabel(int i) { return i < rovers.size() ? rovers.get(i).roverName.substring(4) : ""; }
 public Color roverColor(int i) {
     if (i >= rovers.size()) return new Color(0, 0, 0, 0);
@@ -161,9 +161,21 @@ public Color roverColor(int i) {
     if (p.equals("Depleted")) return new Color(20, 20, 20);
     return new Color(150, 150, 150);
 }
-public double walkerPx(int i) { return i < walkers.size() && walkers.get(i).active ? 546.0 + walkers.get(i).posX / metersPerTwinUnit * 110 : -500; }
-public double walkerPy(int i) { return i < walkers.size() && walkers.get(i).active ? 448.0 + walkers.get(i).posY / metersPerTwinUnit * 110 : -500; }
+public double walkerPx(int i) { return i < walkers.size() && walkers.get(i).active ? 480.0 + walkers.get(i).posX / metersPerTwinUnit * 34.0 : -500; }
+public double walkerPy(int i) { return i < walkers.size() && walkers.get(i).active ? 456.0 + walkers.get(i).posY / metersPerTwinUnit * 34.0 : -500; }
+public double dronePx(int i) { return i < drones.size() ? 480.0 + drones.get(i).tx * 34.0 : -500; }
+public double dronePy(int i) { return i < drones.size() ? 456.0 + drones.get(i).tz * 34.0 : -500; }
+public String droneLabel(int i) { return i < drones.size() ? drones.get(i).id.substring(4) : ""; }
+public Color droneColor(int i) {
+    if (i >= drones.size()) return new Color(0, 0, 0, 0);
+    String p = drones.get(i).phase;
+    if (p.equals("Loading") || p.equals("Handoff")) return new Color(245, 158, 11);
+    if (p.equals("Charging")) return new Color(220, 50, 50);
+    if (p.equals("Standby")) return new Color(90, 130, 160);
+    return new Color(14, 165, 233);
+}
 public String buildingText(int node) {
+    if (node < 0 || node >= nodeKey.length) return "";
     if (node == depotNode) return "outbox: " + sortedWaiting() + " items";
     return offices[node] + " offices  locker " + (int) Math.round(100 * lockerUsed[node] / Math.max(0.01, lockerCapacity(node))) + "%";
 }
@@ -239,9 +251,108 @@ public void applyAction(int a) {
     }
 }
 
-// PPO hook for Jordan: same state, same 4 actions. Until a trained policy is loaded,
-// policy 3 uses the batching rule. Replace the body with the trained network's forward pass.
-public int ppoAction() { return batchingRuleSaysGo() ? 1 : 0; }
+// ===========================================================================
+// PPO policy (dispatchPolicy = 3), trained by Jordan with Stable-Baselines3 (rl_models/train_ppo.py)
+// and exported to ppoPolicyFile (ppo_policy.json). Network: 8 inputs -> 64 tanh -> 64 tanh -> 4 action
+// scores; the action with the highest score is taken (deterministic, as in model.predict).
+// Same 4 actions as Q-learning: 0 wait, 1 send one robot, 2 send all free robots, 3 charge.
+// ===========================================================================
+public double[][] ppoW0, ppoW1, ppoWa;
+public double[] ppoB0, ppoB1, ppoBa;
+public boolean ppoLoaded = false;
+public int ppoLastAction = -1;
+public int[] ppoActionCount = new int[4];
+
+double[] ppoNumbers(String json, String key) {
+    int k = json.indexOf("\"" + key + "\"");
+    if (k < 0) throw new RuntimeException("key " + key + " not found");
+    int start = json.indexOf('[', k), depth = 0, end = start;
+    for (int i = start; i < json.length(); i++) {
+        char c = json.charAt(i);
+        if (c == '[') depth++;
+        else if (c == ']' && --depth == 0) { end = i; break; }
+    }
+    java.util.regex.Matcher m = java.util.regex.Pattern.compile("-?\\d+(\\.\\d+)?([eE][-+]?\\d+)?").matcher(json.substring(start, end));
+    java.util.ArrayList<Double> v = new java.util.ArrayList<Double>();
+    while (m.find()) v.add(Double.parseDouble(m.group()));
+    double[] a = new double[v.size()];
+    for (int i = 0; i < a.length; i++) a[i] = v.get(i);
+    return a;
+}
+
+double[][] ppoMatrix(double[] flat, int rows) {
+    int cols = flat.length / rows;
+    double[][] w = new double[rows][cols];
+    for (int r = 0; r < rows; r++) for (int c = 0; c < cols; c++) w[r][c] = flat[r * cols + c];
+    return w;
+}
+
+public void loadPpoPolicy() {
+    try {
+        java.io.File f = new java.io.File(ppoPolicyFile);
+        String json = new String(java.nio.file.Files.readAllBytes(f.toPath()), java.nio.charset.StandardCharsets.UTF_8);
+        ppoB0 = ppoNumbers(json, "shared_0.bias");   ppoW0 = ppoMatrix(ppoNumbers(json, "shared_0.weight"), ppoB0.length);
+        ppoB1 = ppoNumbers(json, "shared_2.bias");   ppoW1 = ppoMatrix(ppoNumbers(json, "shared_2.weight"), ppoB1.length);
+        ppoBa = ppoNumbers(json, "action_head_bias"); ppoWa = ppoMatrix(ppoNumbers(json, "action_head_weight"), ppoBa.length);
+        if (ppoW0[0].length != 8 || ppoBa.length != 4) throw new RuntimeException("expected 8 inputs and 4 actions");
+        ppoLoaded = true;
+        traceln("Loaded PPO policy (8 -> " + ppoB0.length + " -> " + ppoB1.length + " -> 4) from " + f.getAbsolutePath());
+    } catch (Exception e) {
+        ppoLoaded = false;
+        traceln("PPO policy not loaded (" + e.getMessage() + "): policy 3 uses the batching rule instead");
+    }
+}
+
+double[] ppoLayer(double[][] w, double[] b, double[] x, boolean tanh) {
+    double[] y = new double[b.length];
+    for (int r = 0; r < b.length; r++) {
+        double s = b[r];
+        for (int c = 0; c < x.length; c++) s += w[r][c] * x[c];
+        y[r] = tanh ? Math.tanh(s) : s;
+    }
+    return y;
+}
+
+// action scores for an observation (also used by the verification test)
+public double[] ppoForward(double[] x) {
+    return ppoLayer(ppoWa, ppoBa, ppoLayer(ppoW1, ppoB1, ppoLayer(ppoW0, ppoB0, x, true), true), false);
+}
+public double[] ppoObservation() {
+    int free = 0, charging = 0;
+    double sumB = 0, minB = 100;
+    for (Rover r : rovers) {
+        if (r.isFree()) free++;
+        if (r.phase.equals("Charging")) charging++;
+        sumB += r.battery;
+        minB = Math.min(minB, r.battery);
+    }
+    int n = Math.max(1, rovers.size());
+    double unsorted = 0;                          // mail in the mailroom not sorted yet, in robot slots
+    for (MailItem m : injectQueue) unsorted += m.units;
+    for (MailItem m : itemOf.values()) unsorted += m.units;
+    for (Drop dr : drops) if (time() >= dr.arriveAt) for (MailItem m : dr.items) unsorted += m.units;
+    double h = hourOfDay(), minute = (h * 60) % 60;
+    return new double[] {
+        Math.min(1.0, sortedWaitingUnits() / 15.0),        // waiting_units_norm
+        free / 6.0,                                        // free_rovers_fraction (fleet of 6 in training)
+        sumB / n / 100.0,                                  // avg_fleet_battery
+        minB / 100.0,                                      // min_fleet_battery
+        charging / 2.0,                                    // charger_occupancy (2 pads in training)
+        Math.max(0.0, Math.min(1.0, (h - 8.0) / 9.0)),     // time_of_day_fraction
+        minute >= 40 ? 1.0 : 0.0,                          // class_change_soon
+        Math.min(1.0, unsorted / 50.0)                     // total_unsorted_norm
+    };
+}
+
+public int ppoAction() {
+    if (!ppoLoaded) return batchingRuleSaysGo() ? 1 : 0;   // fallback if the policy file is missing
+    double[] s = ppoForward(ppoObservation());
+    int best = 0;
+    for (int a = 1; a < s.length; a++) if (s[a] > s[best]) best = a;
+    ppoLastAction = best;
+    ppoActionCount[best]++;
+    return best;
+}
 
 // ---- CSV output (for the Streamlit dashboard and the report)
 public void writeLine(String file, String line, boolean append) {
@@ -359,6 +470,132 @@ public String resultHeader() {
     return "policy,robots,pads,batch_fill_pct,amazon_per_day,meters_per_unit,crowd_impact,work_days,arrived,delivered,"
          + "same_day_pct,late_items,avg_hours_to_locker,robot_km,energy_pct,monthly_cost,sim_trip_quiet_min,sim_trip_rush_min,calibration_error,urgent_on_time_pct,depleted_events";
 }
+// ===========================================================================
+// Aerial Urgent Drones (Option A Prototype): UAV-01..03 based at Station E
+// Helipad (-6.420, 7.147), picking up urgent items at Central Depot (-9.280, -0.178)
+// and flying straight-line above walkways & crowds.
+// ===========================================================================
+public static class DroneUnit {
+    public String id, phase = "Standby";
+    public double homeTx, homeTz, tx, ty = 0.22, tz, cruiseY = 2.4, headingRad = 0, battery = 100.0, speedNow = 0;
+    public double phaseUntil = 0, droneSpeedMps = 6.0;
+    public int destNode = -1;
+    public MailItem cargo = null;
+}
+public java.util.ArrayList<DroneUnit> drones = new java.util.ArrayList<DroneUnit>();
+public static final double DEPOT_DRONE_TX = -9.280, DEPOT_DRONE_TZ = -0.178;
+public static final double HELIPAD_TX = -6.420, HELIPAD_TZ = 7.147;
+
+public void initDrones() {
+    drones.clear();
+    double[] offsets = {-0.35, 0.0, 0.35};
+    double[] alts = {2.1, 2.5, 2.9};
+    for (int i = 0; i < 3; i++) {
+        DroneUnit d = new DroneUnit();
+        d.id = String.format("UAV-%02d", i + 1);
+        d.homeTx = HELIPAD_TX + offsets[i];
+        d.homeTz = HELIPAD_TZ;
+        d.tx = d.homeTx; d.tz = d.homeTz; d.ty = 0.22;
+        d.cruiseY = alts[i];
+        drones.add(d);
+    }
+}
+
+public void dispatchDrones() {
+    for (DroneUnit d : drones) {
+        if (!d.phase.equals("Standby") || d.battery < 30.0) continue;
+        int bestB = -1, bestIdx = -1; double bestDue = Double.MAX_VALUE;
+        for (int b : buildingNodes) {
+            java.util.ArrayList<MailItem> q = outbox.get(b);
+            for (int i = 0; i < q.size(); i++) {
+                MailItem m = q.get(i);
+                if (m.urgent && m.deadline < bestDue) { bestDue = m.deadline; bestB = b; bestIdx = i; }
+            }
+        }
+        if (bestB < 0) break;
+        d.cargo = outbox.get(bestB).remove(bestIdx);
+        d.cargo.status = 3; d.cargo.loadedAt = time();
+        d.destNode = bestB;
+        d.phase = "TakeoffDepot";
+    }
+}
+
+boolean moveDroneToward(DroneUnit d, double gx, double gy, double gz, double dt) {
+    double dx = gx - d.tx, dz = gz - d.tz, dy = gy - d.ty;
+    double horizUnits = Math.hypot(dx, dz);
+    if (horizUnits > 1e-4) d.headingRad = Math.atan2(dx, dz);
+    double vertStep = 1.6 * dt;
+    if (Math.abs(dy) > 1e-3 && horizUnits < 0.05) {
+        double moveY = Math.min(Math.abs(dy), vertStep);
+        d.ty += Math.signum(dy) * moveY;
+        d.speedNow = 1.6;
+        d.battery = Math.max(0, d.battery - 0.03 * dt);
+        return Math.abs(gy - d.ty) <= 1e-3;
+    }
+    double maxUnits = (d.droneSpeedMps / Math.max(1.0, metersPerTwinUnit)) * dt;
+    if (horizUnits <= maxUnits) {
+        d.tx = gx; d.tz = gz;
+        d.battery = Math.max(0, d.battery - horizUnits * metersPerTwinUnit / 1000.0 * 8.0);
+        d.speedNow = d.droneSpeedMps;
+        return Math.abs(gy - d.ty) <= 1e-3;
+    } else {
+        d.tx += dx / horizUnits * maxUnits;
+        d.tz += dz / horizUnits * maxUnits;
+        d.battery = Math.max(0, d.battery - maxUnits * metersPerTwinUnit / 1000.0 * 8.0);
+        d.speedNow = d.droneSpeedMps;
+        return false;
+    }
+}
+
+public void stepDrones(double dt) {
+    for (DroneUnit d : drones) {
+        d.speedNow = 0;
+        if (d.phase.equals("Charging")) {
+            d.ty = 0.22;
+            d.battery = Math.min(100.0, d.battery + 2.5 * dt / 60.0);
+            if (d.battery >= 95.0) d.phase = "Standby";
+        } else if (d.phase.equals("TakeoffDepot")) {
+            if (moveDroneToward(d, d.tx, d.cruiseY, d.tz, dt)) d.phase = "ToDepot";
+        } else if (d.phase.equals("ToDepot")) {
+            if (moveDroneToward(d, DEPOT_DRONE_TX, d.cruiseY, DEPOT_DRONE_TZ, dt)) d.phase = "LandingDepot";
+        } else if (d.phase.equals("LandingDepot")) {
+            if (moveDroneToward(d, DEPOT_DRONE_TX, 0.22, DEPOT_DRONE_TZ, dt)) { d.phaseUntil = time() + 10.0; d.phase = "Loading"; }
+        } else if (d.phase.equals("Loading")) {
+            if (time() >= d.phaseUntil) d.phase = "TakeoffDest";
+        } else if (d.phase.equals("TakeoffDest")) {
+            if (moveDroneToward(d, d.tx, d.cruiseY, d.tz, dt)) d.phase = "InFlight";
+        } else if (d.phase.equals("InFlight")) {
+            double bx = nodeTx[d.destNode], bz = nodeTz[d.destNode];
+            if (moveDroneToward(d, bx, d.cruiseY, bz, dt)) d.phase = "LandingDest";
+        } else if (d.phase.equals("LandingDest")) {
+            double bx = nodeTx[d.destNode], bz = nodeTz[d.destNode];
+            if (moveDroneToward(d, bx, 0.22, bz, dt)) { d.phaseUntil = time() + 10.0; d.phase = "Handoff"; }
+        } else if (d.phase.equals("Handoff")) {
+            if (time() >= d.phaseUntil) {
+                if (d.cargo != null) {
+                    if (lockerUsed[d.destNode] + d.cargo.units <= lockerCapacity(d.destNode)) {
+                        lockerUsed[d.destNode] += d.cargo.units;
+                        placeInLocker(d.cargo);
+                    } else {
+                        lockerFullEvents++;
+                        returnToOutbox(d.cargo);
+                    }
+                    d.cargo = null;
+                }
+                d.phase = "TakeoffHome";
+            }
+        } else if (d.phase.equals("TakeoffHome")) {
+            if (moveDroneToward(d, d.tx, d.cruiseY, d.tz, dt)) d.phase = "Returning";
+        } else if (d.phase.equals("Returning")) {
+            if (moveDroneToward(d, d.homeTx, d.cruiseY, d.homeTz, dt)) d.phase = "LandingHome";
+        } else if (d.phase.equals("LandingHome")) {
+            if (moveDroneToward(d, d.homeTx, 0.22, d.homeTz, dt)) {
+                d.phase = (d.battery < 90.0) ? "Charging" : "Standby";
+            }
+        }
+    }
+}
+
 public String resultRow() {
     return dispatchPolicy + "," + numberOfRovers + "," + numberOfChargingPads + "," + f1(batchFillPct) + "," + f1(amazonPackagesPerDay) + ","
          + f1(metersPerTwinUnit) + "," + String.format(java.util.Locale.US, "%.3f", crowdImpactPerWalker) + "," + workDays + ","
@@ -372,11 +609,15 @@ depotNode = indexOfNode(depotKey);
 for (int i = 0; i < rovers.size(); i++) {
     Rover r = rovers.get(i);
     r.roverName = String.format("AMR-%02d", i + 1);     // same ids as the 3D twin fleet
-    r.curNode = depotNode; r.posX = nodeX[depotNode]; r.posY = nodeY[depotNode];
+    int dock = indexOfNode("dock" + (i + 1));
+    r.homeDockNode = dock >= 0 ? dock : depotNode;
+    r.curNode = r.homeDockNode; r.posX = nodeX[r.homeDockNode]; r.posY = nodeY[r.homeDockNode];
 }
+initDrones();
 writeLine("daily_kpis.csv", "day,policy,arrived,eligible,same_day,same_day_pct,delivered,avg_hours_to_locker,"
     + "left_in_mailroom,max_in_mailroom,late_drops,robot_km,energy_pct,locker_full_events,clerk_util_pct,q_reward,q_epsilon", false);
 if (dispatchPolicy == 2 && rlLoadQTable) loadQTable();
+if (dispatchPolicy == 3) loadPpoPolicy();
 traceln("MDC Campus Courier v2: " + nodeKey.length + " walkway nodes, " + edgeList.length + " links, "
         + buildingNodes.length + " buildings, " + rovers.size() + " robots, " + walkers.size() + " walkers, "
         + "mailroom = " + nodeName[depotNode] + ", " + workDays + " working days, policy " + dispatchPolicy);]]></StartupCode>
@@ -977,7 +1218,7 @@ traceln("MDC Campus Courier v2: " + nodeKey.length + " walkway nodes, " + edgeLi
 						<UnitType><![CDATA[NONE]]></UnitType>
 						<SdArray>false</SdArray>
 						<DefaultValue Class="CodeValue">
-							<Code><![CDATA["b1:25,b2:9,b3:2,b4:4,b5:1,b6:1,b7:3,ba:2,bj:1,b8:0,b9:0"]]></Code>
+							<Code><![CDATA["b1:25,b2:9,b3:2,b4:4,b5:1,b6:1,b7:3,b8:1,b9:1,ba:2,b20:1,b33:1"]]></Code>
 						</DefaultValue>
 						<ParameterEditor>
 							<Id>1762800000074</Id>
@@ -1003,7 +1244,7 @@ traceln("MDC Campus Courier v2: " + nodeKey.length + " walkway nodes, " + edgeLi
 						<UnitType><![CDATA[NONE]]></UnitType>
 						<SdArray>false</SdArray>
 						<DefaultValue Class="CodeValue">
-							<Code><![CDATA["b3"]]></Code>
+							<Code><![CDATA["depot_bay"]]></Code>
 						</DefaultValue>
 						<ParameterEditor>
 							<Id>1762800000076</Id>
@@ -1549,7 +1790,7 @@ traceln("MDC Campus Courier v2: " + nodeKey.length + " walkway nodes, " + edgeLi
 						<UnitType><![CDATA[NONE]]></UnitType>
 						<SdArray>false</SdArray>
 						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[2]]></Code>
+							<Code><![CDATA[6]]></Code>
 						</DefaultValue>
 						<ParameterEditor>
 							<Id>1762800000118</Id>
@@ -2199,7 +2440,7 @@ traceln("MDC Campus Courier v2: " + nodeKey.length + " walkway nodes, " + edgeLi
 						<UnitType><![CDATA[NONE]]></UnitType>
 						<SdArray>false</SdArray>
 						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[false]]></Code>
+							<Code><![CDATA[true]]></Code>
 						</DefaultValue>
 						<ParameterEditor>
 							<Id>1762800000168</Id>
@@ -2445,7 +2686,7 @@ traceln("MDC Campus Courier v2: " + nodeKey.length + " walkway nodes, " + edgeLi
 		<UnitType><![CDATA[NONE]]></UnitType>
 		<SdArray>false</SdArray>
 		<DefaultValue Class="CodeValue">
-			<Code><![CDATA[0]]></Code>
+			<Code><![CDATA[15]]></Code>
 		</DefaultValue>
 		<ParameterEditor>
 			<Id>1795489029262</Id>
@@ -2495,6 +2736,29 @@ traceln("MDC Campus Courier v2: " + nodeKey.length + " walkway nodes, " + edgeLi
 		</DefaultValue>
 		<ParameterEditor>
 			<Id>1795489029266</Id>
+			<EditorContolType>TEXT_BOX</EditorContolType>
+			<MinSliderValue><![CDATA[0]]></MinSliderValue>
+			<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+			<DelimeterType>NO_DELIMETER</DelimeterType>
+		</ParameterEditor>
+	</Properties>
+</Variable><Variable Class="Parameter">
+	<Id>1795489079298</Id>
+	<Name><![CDATA[ppoPolicyFile]]></Name>
+	<X>50</X><Y>1818</Y>
+	<Label><X>10</X><Y>0</Y></Label>
+	<PublicFlag>false</PublicFlag>
+	<PresentationFlag>true</PresentationFlag>
+	<ShowLabel>true</ShowLabel>
+	<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+		<Type><![CDATA[String]]></Type>
+		<UnitType><![CDATA[NONE]]></UnitType>
+		<SdArray>false</SdArray>
+		<DefaultValue Class="CodeValue">
+			<Code><![CDATA["../exports/ppo_policy.json"]]></Code>
+		</DefaultValue>
+		<ParameterEditor>
+			<Id>1795489079299</Id>
 			<EditorContolType>TEXT_BOX</EditorContolType>
 			<MinSliderValue><![CDATA[0]]></MinSliderValue>
 			<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
@@ -2618,11 +2882,13 @@ for (Walker w : walkers) {
 for (int i = 0; i < crowd.length; i++) java.util.Arrays.fill(crowd[i], 0);
 for (Walker w : walkers) { w.step(stepSec); if (w.active && w.edgeFrom >= 0) crowd[w.edgeFrom][w.edgeTo]++; }
 for (Rover r : rovers) r.step(stepSec);
-// idle robots that are low go to the chargers at the mailroom
+stepDrones(stepSec);
+// idle robots that are low return to their dedicated charging bay
 for (Rover r : rovers)
     if (r.isFree() && r.battery <= chargingThresholdPct) {
-        if (r.curNode == depotNode) requestCharge(r);
-        else { r.goTo(depotNode); r.setPhase("Returning"); }
+        int dock = r.homeDockNode >= 0 ? r.homeDockNode : depotNode;
+        if (r.curNode == dock) requestCharge(r);
+        else { r.goTo(dock); r.setPhase("Returning"); }
     }]]></Action>
 				</Event>
 				<Event>
@@ -2753,7 +3019,8 @@ calibrationProbe();]]></Action>
 						</RecurrenceCode>
 						<Condition><![CDATA[false]]></Condition>
 					</Properties>
-					<Action><![CDATA[if (dispatchPolicy == 2 && robotsOnDuty()) qLearningStep();]]></Action>
+					<Action><![CDATA[if (dispatchPolicy == 2 && robotsOnDuty()) qLearningStep();
+else if (dispatchPolicy == 3 && robotsOnDuty()) applyAction(ppoAction());]]></Action>
 				</Event>
 				<Event>
 					<Id>1762800000214</Id>
@@ -3073,7 +3340,7 @@ outbox.get(m.dest).add(m);]]></Body>
 					<PresentationFlag>false</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Body><![CDATA[Rover best = null;
-for (Rover r : rovers) if (r.isFree() && r.curNode == depotNode && r.battery > chargingThresholdPct) { best = r; break; }
+for (Rover r : rovers) if (r.isFree() && (r.curNode == depotNode || r.curNode == r.homeDockNode) && r.battery > chargingThresholdPct) { best = r; break; }
 if (best == null) return false;
 int first = -1; double most = 0;
 for (int b : buildingNodes) {
@@ -3146,9 +3413,10 @@ return units >= batchFillPct / 100.0 * roverCapacityPackages
 					<ShowLabel>true</ShowLabel>
 					<Body><![CDATA[// every 30 s while the robots are on duty
 if (!robotsOnDuty()) return;
+dispatchDrones();
 if (dispatchPolicy == 0) { while (sortedWaiting() > 0 && sendOneRobot()) { } }      // baseline: send at once
 else if (dispatchPolicy == 1) { while (batchingRuleSaysGo() && sendOneRobot()) { } }
-else if (dispatchPolicy == 3) { applyAction(ppoAction()); }
+// policy 3 (PPO) also decides in the rlDecision event, every rlDecisionMinutes like in training
 // policy 2 (Q-learning) decides in the rlDecision event]]></Body>
 				</Function>
 				<Function AccessType="default" StaticFunction="false">
@@ -3236,10 +3504,24 @@ sb.append("{\"source\":\"AnyLogic\",\"simTime\":").append(f1(time()))
 for (int i = 0; i < rovers.size(); i++) {
     Rover r = rovers.get(i);
     if (i > 0) sb.append(",");
+    double rtx = r.posX / metersPerTwinUnit;
+    double rtz = r.posY / metersPerTwinUnit;
+    if (r.isTraveling()) {
+        // Keep-right sidewalk lane (+0.045 twin units right of travel direction)
+        rtx += -Math.cos(r.headingRad) * 0.045;
+        rtz +=  Math.sin(r.headingRad) * 0.045;
+    }
     sb.append(String.format(java.util.Locale.US,
         "{\"id\":\"%s\",\"x\":%.3f,\"y\":0.05,\"z\":%.3f,\"heading\":%.4f,\"battery\":%.1f,\"speed\":%.2f,\"status\":\"%s\",\"cargo\":%d,\"slots\":%d}",
-        r.roverName, r.posX / metersPerTwinUnit, r.posY / metersPerTwinUnit, r.headingRad, r.battery,
+        r.roverName, rtx, rtz, r.headingRad, r.battery,
         r.speedNow, r.phase, r.cargo.size(), r.cargoSlots()));
+}
+for (int i = 0; i < drones.size(); i++) {
+    DroneUnit d = drones.get(i);
+    if (rovers.size() > 0 || i > 0) sb.append(",");
+    sb.append(String.format(java.util.Locale.US,
+        "{\"id\":\"%s\",\"x\":%.3f,\"y\":%.3f,\"z\":%.3f,\"heading\":%.4f,\"battery\":%.1f,\"speed\":%.2f,\"status\":\"%s\",\"cargo\":%d}",
+        d.id, d.tx, d.ty, d.tz, d.headingRad, d.battery, d.speedNow, d.phase, d.cargo != null ? 1 : 0));
 }
 sb.append("],\"pedestrians\":[");
 boolean first = true;
@@ -3248,8 +3530,21 @@ for (int i = 0; i < walkers.size(); i++) {
     if (!w.active) continue;
     if (!first) sb.append(",");
     first = false;
-    sb.append(String.format(java.util.Locale.US, "{\"id\":\"ped-%d\",\"x\":%.3f,\"z\":%.3f}", i + 1,
-        w.posX / metersPerTwinUnit, w.posY / metersPerTwinUnit));
+    double wtx = w.posX / metersPerTwinUnit;
+    double wtz = w.posY / metersPerTwinUnit;
+    if (w.edgeFrom >= 0 && w.edgeTo >= 0 && w.edgeFrom < nodeX.length && w.edgeTo < nodeX.length) {
+        double wdx = nodeX[w.edgeTo] - nodeX[w.edgeFrom];
+        double wdy = nodeY[w.edgeTo] - nodeY[w.edgeFrom];
+        double wl = Math.hypot(wdx, wdy);
+        if (wl > 1e-6) {
+            double wh = Math.atan2(wdx, wdy);
+            // Outer pedestrian sidewalk strip (+0.095..+0.125 twin units right of travel direction)
+            double laneOff = 0.095 + (i % 3) * 0.015;
+            wtx += -Math.cos(wh) * laneOff;
+            wtz +=  Math.sin(wh) * laneOff;
+        }
+    }
+    sb.append(String.format(java.util.Locale.US, "{\"id\":\"ped-%d\",\"x\":%.3f,\"z\":%.3f}", i + 1, wtx, wtz));
 }
 sb.append("]}");
 postToTwin(sb.toString(), twinUrl);]]></Body>
@@ -4263,7 +4558,7 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-10855846</Color>
-					<Text><![CDATA[Robots: gray idle - orange loading / locker - green delivering - purple returning - red charging.   Pink dots: students walking.]]></Text>
+					<Text><![CDATA[AMRs: gray idle, green delivering, purple returning, red charging.  Cyan: UAV drones.  Pink: students.]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
 						<Size>11</Size>
@@ -4272,8 +4567,8 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Alignment>LEFT</Alignment>
 				</Text>
 				<Rectangle>
-					<Id>1762800000231</Id>
-					<Name><![CDATA[rect8]]></Name>
+					<Id>1796000000001</Id>
+					<Name><![CDATA[map_rect_1]]></Name>
 					<X>20</X><Y>120</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
@@ -4294,9 +4589,9 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<FillMaterial>null</FillMaterial>
 				</Rectangle>
 				<Rectangle>
-					<Id>1762800000232</Id>
-					<Name><![CDATA[rect9]]></Name>
-					<X>326</X><Y>332.5</Y>
+					<Id>1796000000002</Id>
+					<Name><![CDATA[map_rect_2]]></Name>
+					<X>415.4</X><Y>432.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4309,16 +4604,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor/>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<Width>446</Width>
-					<Height>231</Height>
+					<Width>112.2</Width>
+					<Height>46.2</Height>
 					<Rotation>0.0</Rotation>
 					<FillColor>-5583381</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Rectangle>
 				<Text>
-					<Id>1762800000233</Id>
-					<Name><![CDATA[text10]]></Name>
-					<X>546</X><Y>448</Y>
+					<Id>1796000000003</Id>
+					<Name><![CDATA[map_text_3]]></Name>
+					<X>471.5</X><Y>456.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4331,15 +4626,15 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Text><![CDATA[Central Lake]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>12</Size>
+						<Size>10</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
-				<Polyline>
-					<Id>1762800000234</Id>
-					<Name><![CDATA[walk11]]></Name>
-					<X>843</X><Y>448</Y>
+				<Rectangle>
+					<Id>1796000000004</Id>
+					<Name><![CDATA[map_rect_4]]></Name>
+					<X>214.8</X><Y>146.6</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4348,26 +4643,41 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>1</LineWidth>
+					<LineColor>-7035976</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<BeginArrowSize>1</BeginArrowSize>
-					<BeginArrowStyle>0</BeginArrowStyle>
-					<EndArrowSize>1</EndArrowSize>
-					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<Width>132.6</Width>
+					<Height>74.8</Height>
+					<Rotation>0.0</Rotation>
+					<FillColor>-1511691</FillColor>
 					<FillMaterial>null</FillMaterial>
-					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-49.5</X><Y>0</Y><Z>0</Z></Point>
-					</Points>
-					<Closed>false</Closed>
-				</Polyline>
+				</Rectangle>
+				<Text>
+					<Id>1796000000005</Id>
+					<Name><![CDATA[map_text_5]]></Name>
+					<X>281.1</X><Y>139.8</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-13418155</Color>
+					<Text><![CDATA[6 NW AMR Charging Bays]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>10</Size>
+						<Style>1</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
 				<Polyline>
-					<Id>1762800000235</Id>
-					<Name><![CDATA[walk12]]></Name>
-					<X>843</X><Y>448</Y>
+					<Id>1796000000006</Id>
+					<Name><![CDATA[map_walk_6]]></Name>
+					<X>657.8</X><Y>453.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4376,26 +4686,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-49.5</X><Y>-137.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-101.3</X><Y>2.6</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000236</Id>
-					<Name><![CDATA[walk13]]></Name>
-					<X>843</X><Y>448</Y>
+					<Id>1796000000007</Id>
+					<Name><![CDATA[map_walk_7]]></Name>
+					<X>561.4</X><Y>582.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4404,26 +4714,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-49.5</X><Y>137.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-4.9</X><Y>-83.7</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000237</Id>
-					<Name><![CDATA[walk14]]></Name>
-					<X>634</X><Y>629.5</Y>
+					<Id>1796000000008</Id>
+					<Name><![CDATA[map_walk_8]]></Name>
+					<X>561.4</X><Y>582.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4432,26 +4742,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>159.5</X><Y>-44</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-54.2</X><Y>-83.7</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000238</Id>
-					<Name><![CDATA[walk15]]></Name>
-					<X>634</X><Y>629.5</Y>
+					<Id>1796000000009</Id>
+					<Name><![CDATA[map_walk_9]]></Name>
+					<X>527.6</X><Y>405.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4460,26 +4770,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>0</X><Y>-44</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>28.9</X><Y>8.3</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000239</Id>
-					<Name><![CDATA[walk16]]></Name>
-					<X>518.5</X><Y>272</Y>
+					<Id>1796000000010</Id>
+					<Name><![CDATA[map_walk_10]]></Name>
+					<X>527.6</X><Y>405.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4488,26 +4798,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>27.5</X><Y>38.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-47.6</X><Y>8.3</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000240</Id>
-					<Name><![CDATA[walk17]]></Name>
-					<X>518.5</X><Y>272</Y>
+					<Id>1796000000011</Id>
+					<Name><![CDATA[map_walk_11]]></Name>
+					<X>527.6</X><Y>405.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4516,26 +4826,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-214.5</X><Y>38.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>30.6</X><Y>-10.4</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000241</Id>
-					<Name><![CDATA[walk18]]></Name>
-					<X>854</X><Y>206</Y>
+					<Id>1796000000012</Id>
+					<Name><![CDATA[map_walk_12]]></Name>
+					<X>628.8</X><Y>270.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4544,26 +4854,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-60.5</X><Y>104.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-70.6</X><Y>123.9</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000242</Id>
-					<Name><![CDATA[walk19]]></Name>
-					<X>854</X><Y>206</Y>
+					<Id>1796000000013</Id>
+					<Name><![CDATA[map_walk_13]]></Name>
+					<X>628.8</X><Y>270.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4572,26 +4882,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-55</X><Y>44</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-48.5</X><Y>-12.1</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000243</Id>
-					<Name><![CDATA[walk20]]></Name>
-					<X>367.8</X><Y>624</Y>
+					<Id>1796000000014</Id>
+					<Name><![CDATA[map_walk_14]]></Name>
+					<X>443.1</X><Y>583.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4600,26 +4910,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>0</X><Y>-38.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-18.2</X><Y>-85.0</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000244</Id>
-					<Name><![CDATA[walk21]]></Name>
-					<X>367.8</X><Y>624</Y>
+					<Id>1796000000015</Id>
+					<Name><![CDATA[map_walk_15]]></Name>
+					<X>443.1</X><Y>583.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4628,26 +4938,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-63.8</X><Y>-38.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-37.9</X><Y>-85.0</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000245</Id>
-					<Name><![CDATA[walk22]]></Name>
-					<X>757.2</X><Y>266.5</Y>
+					<Id>1796000000016</Id>
+					<Name><![CDATA[map_walk_16]]></Name>
+					<X>564.1</X><Y>338.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4656,26 +4966,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>36.3</X><Y>44</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-5.9</X><Y>56.1</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000246</Id>
-					<Name><![CDATA[walk23]]></Name>
-					<X>757.2</X><Y>266.5</Y>
+					<Id>1796000000017</Id>
+					<Name><![CDATA[map_walk_17]]></Name>
+					<X>564.1</X><Y>338.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4684,26 +4994,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>41.8</X><Y>-16.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-74.6</X><Y>-79.9</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000247</Id>
-					<Name><![CDATA[walk24]]></Name>
-					<X>249</X><Y>272</Y>
+					<Id>1796000000018</Id>
+					<Name><![CDATA[map_walk_18]]></Name>
+					<X>564.1</X><Y>338.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4712,26 +5022,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>55</X><Y>38.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>16.2</X><Y>-79.9</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000248</Id>
-					<Name><![CDATA[walk25]]></Name>
-					<X>249</X><Y>272</Y>
+					<Id>1796000000019</Id>
+					<Name><![CDATA[map_walk_19]]></Name>
+					<X>446.2</X><Y>409.3</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4740,26 +5050,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-11</X><Y>38.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>33.8</X><Y>4.2</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000249</Id>
-					<Name><![CDATA[walk26]]></Name>
-					<X>150</X><Y>272</Y>
+					<Id>1796000000020</Id>
+					<Name><![CDATA[map_walk_20]]></Name>
+					<X>446.2</X><Y>409.3</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4768,26 +5078,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>88</X><Y>38.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-41.0</X><Y>4.2</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000250</Id>
-					<Name><![CDATA[walk27]]></Name>
-					<X>150</X><Y>272</Y>
+					<Id>1796000000021</Id>
+					<Name><![CDATA[map_walk_21]]></Name>
+					<X>446.2</X><Y>409.3</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4796,26 +5106,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>11</X><Y>-22</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-61.4</X><Y>4.2</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000251</Id>
-					<Name><![CDATA[walk28]]></Name>
-					<X>95</X><Y>151</Y>
+					<Id>1796000000022</Id>
+					<Name><![CDATA[map_walk_22]]></Name>
+					<X>557.9</X><Y>168.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4824,26 +5134,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>66</X><Y>99</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-68.5</X><Y>50.9</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000252</Id>
-					<Name><![CDATA[walk29]]></Name>
-					<X>95</X><Y>151</Y>
+					<Id>1796000000023</Id>
+					<Name><![CDATA[map_walk_23]]></Name>
+					<X>557.9</X><Y>168.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4852,26 +5162,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>11</X><Y>187</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>22.4</X><Y>90.8</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000253</Id>
-					<Name><![CDATA[walk30]]></Name>
-					<X>95</X><Y>503</Y>
+					<Id>1796000000024</Id>
+					<Name><![CDATA[map_walk_24]]></Name>
+					<X>328.3</X><Y>368.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4880,26 +5190,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>88</X><Y>11</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>32.7</X><Y>26.4</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000254</Id>
-					<Name><![CDATA[walk31]]></Name>
-					<X>95</X><Y>503</Y>
+					<Id>1796000000025</Id>
+					<Name><![CDATA[map_walk_25]]></Name>
+					<X>328.3</X><Y>368.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4908,26 +5218,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>11</X><Y>-165</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>15.7</X><Y>53.6</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000255</Id>
-					<Name><![CDATA[walk32]]></Name>
-					<X>95</X><Y>503</Y>
+					<Id>1796000000026</Id>
+					<Name><![CDATA[map_walk_26]]></Name>
+					<X>351.2</X><Y>459.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4936,26 +5246,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>0</X><Y>110</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>16.6</X><Y>16.7</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000256</Id>
-					<Name><![CDATA[walk33]]></Name>
-					<X>793.5</X><Y>448</Y>
+					<Id>1796000000027</Id>
+					<Name><![CDATA[map_walk_27]]></Name>
+					<X>351.2</X><Y>459.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4964,26 +5274,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>0</X><Y>-137.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-7.2</X><Y>-37.7</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000257</Id>
-					<Name><![CDATA[walk34]]></Name>
-					<X>793.5</X><Y>448</Y>
+					<Id>1796000000028</Id>
+					<Name><![CDATA[map_walk_28]]></Name>
+					<X>351.2</X><Y>459.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -4992,26 +5302,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>0</X><Y>137.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-61.6</X><Y>-9.8</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000258</Id>
-					<Name><![CDATA[walk35]]></Name>
-					<X>793.5</X><Y>310.5</Y>
+					<Id>1796000000029</Id>
+					<Name><![CDATA[map_walk_29]]></Name>
+					<X>489.4</X><Y>218.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5020,26 +5330,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-247.5</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0.1</X><Y>39.9</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000259</Id>
-					<Name><![CDATA[walk36]]></Name>
-					<X>793.5</X><Y>310.5</Y>
+					<Id>1796000000030</Id>
+					<Name><![CDATA[map_walk_30]]></Name>
+					<X>707.3</X><Y>167.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5048,26 +5358,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>5.5</X><Y>-60.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-127.0</X><Y>91.4</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000260</Id>
-					<Name><![CDATA[walk37]]></Name>
-					<X>793.5</X><Y>585.5</Y>
+					<Id>1796000000031</Id>
+					<Name><![CDATA[map_walk_31]]></Name>
+					<X>556.5</X><Y>456.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5076,26 +5386,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-159.5</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0.0</X><Y>-42.5</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000261</Id>
-					<Name><![CDATA[walk38]]></Name>
-					<X>546</X><Y>310.5</Y>
+					<Id>1796000000032</Id>
+					<Name><![CDATA[map_walk_32]]></Name>
+					<X>556.5</X><Y>456.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5104,26 +5414,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-242</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0.0</X><Y>42.5</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000262</Id>
-					<Name><![CDATA[walk39]]></Name>
-					<X>634</X><Y>585.5</Y>
+					<Id>1796000000033</Id>
+					<Name><![CDATA[map_walk_33]]></Name>
+					<X>556.5</X><Y>413.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5132,26 +5442,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-266.2</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-76.5</X><Y>0.0</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000263</Id>
-					<Name><![CDATA[walk40]]></Name>
-					<X>367.8</X><Y>585.5</Y>
+					<Id>1796000000034</Id>
+					<Name><![CDATA[map_walk_34]]></Name>
+					<X>556.5</X><Y>413.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5160,26 +5470,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-63.8</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>1.7</X><Y>-18.7</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000264</Id>
-					<Name><![CDATA[walk41]]></Name>
-					<X>304</X><Y>310.5</Y>
+					<Id>1796000000035</Id>
+					<Name><![CDATA[map_walk_35]]></Name>
+					<X>556.5</X><Y>498.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5188,26 +5498,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>0</X><Y>137.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-49.3</X><Y>0.0</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000265</Id>
-					<Name><![CDATA[walk42]]></Name>
-					<X>304</X><Y>310.5</Y>
+					<Id>1796000000036</Id>
+					<Name><![CDATA[map_walk_36]]></Name>
+					<X>480.0</X><Y>413.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5216,26 +5526,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-66</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-74.8</X><Y>0.0</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000266</Id>
-					<Name><![CDATA[walk43]]></Name>
-					<X>304</X><Y>585.5</Y>
+					<Id>1796000000037</Id>
+					<Name><![CDATA[map_walk_37]]></Name>
+					<X>507.2</X><Y>498.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5244,26 +5554,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>0</X><Y>-137.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-82.3</X><Y>0.0</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000267</Id>
-					<Name><![CDATA[walk44]]></Name>
-					<X>304</X><Y>585.5</Y>
+					<Id>1796000000038</Id>
+					<Name><![CDATA[map_walk_38]]></Name>
+					<X>424.9</X><Y>498.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5272,26 +5582,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-121</X><Y>-71.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-19.7</X><Y>0.0</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000268</Id>
-					<Name><![CDATA[walk45]]></Name>
-					<X>304</X><Y>448</Y>
+					<Id>1796000000039</Id>
+					<Name><![CDATA[map_walk_39]]></Name>
+					<X>405.2</X><Y>413.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5300,26 +5610,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-66</X><Y>-137.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0.0</X><Y>42.5</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000269</Id>
-					<Name><![CDATA[walk46]]></Name>
-					<X>238</X><Y>310.5</Y>
+					<Id>1796000000040</Id>
+					<Name><![CDATA[map_walk_40]]></Name>
+					<X>405.2</X><Y>413.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5328,26 +5638,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-77</X><Y>-60.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-20.4</X><Y>0.0</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000270</Id>
-					<Name><![CDATA[walk47]]></Name>
-					<X>238</X><Y>310.5</Y>
+					<Id>1796000000041</Id>
+					<Name><![CDATA[map_walk_41]]></Name>
+					<X>405.2</X><Y>498.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5356,26 +5666,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-27.5</X><Y>-143</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>0.0</X><Y>-42.5</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000271</Id>
-					<Name><![CDATA[walk48]]></Name>
-					<X>161</X><Y>250</Y>
+					<Id>1796000000042</Id>
+					<Name><![CDATA[map_walk_42]]></Name>
+					<X>405.2</X><Y>498.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5384,26 +5694,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-55</X><Y>88</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-37.4</X><Y>-22.1</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000272</Id>
-					<Name><![CDATA[walk49]]></Name>
-					<X>161</X><Y>250</Y>
+					<Id>1796000000043</Id>
+					<Name><![CDATA[map_walk_43]]></Name>
+					<X>405.2</X><Y>456.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5412,26 +5722,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>49.5</X><Y>-82.5</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-20.4</X><Y>-42.5</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000273</Id>
-					<Name><![CDATA[walk50]]></Name>
-					<X>183</X><Y>514</Y>
+					<Id>1796000000044</Id>
+					<Name><![CDATA[map_walk_44]]></Name>
+					<X>384.8</X><Y>413.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5440,26 +5750,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-77</X><Y>-176</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-23.8</X><Y>-18.7</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000274</Id>
-					<Name><![CDATA[walk51]]></Name>
-					<X>183</X><Y>514</Y>
+					<Id>1796000000045</Id>
+					<Name><![CDATA[map_walk_45]]></Name>
+					<X>361.0</X><Y>394.8</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5468,26 +5778,26 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-88</X><Y>99</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-17.0</X><Y>27.2</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
 				<Polyline>
-					<Id>1762800000275</Id>
-					<Name><![CDATA[walk52]]></Name>
-					<X>95</X><Y>613</Y>
+					<Id>1796000000046</Id>
+					<Name><![CDATA[map_walk_46]]></Name>
+					<X>361.0</X><Y>394.8</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5496,26 +5806,433 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<ZHeight>0</ZHeight>
-					<LineWidth>3</LineWidth>
-					<LineColor>-8882056</LineColor>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
 					<BeginArrowSize>1</BeginArrowSize>
 					<BeginArrowStyle>0</BeginArrowStyle>
 					<EndArrowSize>1</EndArrowSize>
 					<EndArrowStyle>0</EndArrowStyle>
-					<FillColor/>
+					<FillColor/> 
 					<FillMaterial>null</FillMaterial>
 					<Points>
-					   <Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-					   <Point><X>-38.5</X><Y>99</Y><Z>0</Z></Point>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-78.2</X><Y>-180.2</Y><Z>0</Z></Point>
 					</Points>
 					<Closed>false</Closed>
 				</Polyline>
+				<Polyline>
+					<Id>1796000000047</Id>
+					<Name><![CDATA[map_walk_47]]></Name>
+					<X>367.8</X><Y>476.4</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-23.8</X><Y>-54.4</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000048</Id>
+					<Name><![CDATA[map_walk_48]]></Name>
+					<X>367.8</X><Y>476.4</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-78.2</X><Y>-26.5</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000049</Id>
+					<Name><![CDATA[map_walk_49]]></Name>
+					<X>344.0</X><Y>422.0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-54.4</X><Y>27.9</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000050</Id>
+					<Name><![CDATA[map_walk_50]]></Name>
+					<X>289.6</X><Y>449.9</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-67.3</X><Y>0.0</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000051</Id>
+					<Name><![CDATA[map_walk_51]]></Name>
+					<X>289.6</X><Y>449.9</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-6.8</X><Y>-235.3</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000052</Id>
+					<Name><![CDATA[map_walk_52]]></Name>
+					<X>282.8</X><Y>214.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>206.7</X><Y>44.2</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000053</Id>
+					<Name><![CDATA[map_walk_53]]></Name>
+					<X>282.8</X><Y>214.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>44.0</X><Y>-13.5</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000054</Id>
+					<Name><![CDATA[map_walk_54]]></Name>
+					<X>282.8</X><Y>214.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>44.9</X><Y>-44.6</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000055</Id>
+					<Name><![CDATA[map_walk_55]]></Name>
+					<X>282.8</X><Y>214.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-46.4</X><Y>-49.0</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000056</Id>
+					<Name><![CDATA[map_walk_56]]></Name>
+					<X>282.8</X><Y>214.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-49.5</X><Y>-18.1</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000057</Id>
+					<Name><![CDATA[map_walk_57]]></Name>
+					<X>282.8</X><Y>214.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-8.9</X><Y>-18.5</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000058</Id>
+					<Name><![CDATA[map_walk_58]]></Name>
+					<X>282.8</X><Y>214.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-4.8</X><Y>-48.0</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Polyline>
+					<Id>1796000000059</Id>
+					<Name><![CDATA[map_walk_59]]></Name>
+					<X>489.5</X><Y>258.8</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>2</LineWidth>
+					<LineColor>-7895161</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<BeginArrowSize>1</BeginArrowSize>
+					<BeginArrowStyle>0</BeginArrowStyle>
+					<EndArrowSize>1</EndArrowSize>
+					<EndArrowStyle>0</EndArrowStyle>
+					<FillColor/> 
+					<FillMaterial>null</FillMaterial>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>90.8</X><Y>0.0</Y><Z>0</Z></Point>
+					</Points>
+					<Closed>false</Closed>
+				</Polyline>
+				<Rectangle>
+					<Id>1796000000060</Id>
+					<Name><![CDATA[map_rect_60]]></Name>
+					<X>146.8</X><Y>415.2</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>0</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-2525434</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<Width>85.0</Width>
+					<Height>71.4</Height>
+					<Rotation>0.0</Rotation>
+					<FillColor>-68665</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Rectangle>
+				<Text>
+					<Id>1796000000061</Id>
+					<Name><![CDATA[map_text_61]]></Name>
+					<X>189.3</X><Y>406.7</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-4959479</Color>
+					<Text><![CDATA[MDC Central Sorting Depot]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>10</Size>
+						<Style>1</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
 				<Oval>
-					<Id>1762800000276</Id>
-					<Name><![CDATA[oval53]]></Name>
-					<X>843</X><Y>448</Y>
+					<Id>1796000000062</Id>
+					<Name><![CDATA[map_oval_62]]></Name>
+					<X>222.3</X><Y>449.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5528,16 +6245,103 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>9</RadiusX>
+					<RadiusY>9</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-2525434</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000063</Id>
+					<Name><![CDATA[map_text_63]]></Name>
+					<X>222.3</X><Y>463.9</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-8899313</Color>
+					<Text><![CDATA[]]></Text>
+					<TextCode><![CDATA[buildingText(27)]]></TextCode>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>9</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000064</Id>
+					<Name><![CDATA[map_oval_64]]></Name>
+					<X>261.7</X><Y>699.0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-16612153</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>12</RadiusX>
+					<RadiusY>12</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-278748</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000065</Id>
+					<Name><![CDATA[map_text_65]]></Name>
+					<X>261.7</X><Y>677.0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-16553567</Color>
+					<Text><![CDATA[Station E: Drone Helipad (3 UAVs)]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>10</Size>
+						<Style>1</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000066</Id>
+					<Name><![CDATA[map_oval_66]]></Name>
+					<X>657.8</X><Y>453.4</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000277</Id>
-					<Name><![CDATA[text54]]></Name>
-					<X>843</X><Y>420</Y>
+					<Id>1796000000067</Id>
+					<Name><![CDATA[map_text_67]]></Name>
+					<X>657.8</X><Y>435.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5547,18 +6351,18 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16764276</Color>
-					<Text><![CDATA[Bldg 1 - Administration]]></Text>
+					<Text><![CDATA[Bldg 1]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000278</Id>
-					<Name><![CDATA[text55]]></Name>
-					<X>843</X><Y>463</Y>
+					<Id>1796000000068</Id>
+					<Name><![CDATA[map_text_68]]></Name>
+					<X>657.8</X><Y>464.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5567,20 +6371,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(0)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000279</Id>
-					<Name><![CDATA[oval56]]></Name>
-					<X>634</X><Y>629.5</Y>
+					<Id>1796000000069</Id>
+					<Name><![CDATA[map_oval_69]]></Name>
+					<X>561.4</X><Y>582.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5593,16 +6397,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000280</Id>
-					<Name><![CDATA[text57]]></Name>
-					<X>634</X><Y>601.5</Y>
+					<Id>1796000000070</Id>
+					<Name><![CDATA[map_text_70]]></Name>
+					<X>561.4</X><Y>604.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5612,18 +6416,18 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16764276</Color>
-					<Text><![CDATA[Bldg 2 - Library]]></Text>
+					<Text><![CDATA[Bldg 2]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000281</Id>
-					<Name><![CDATA[text58]]></Name>
-					<X>634</X><Y>644.5</Y>
+					<Id>1796000000071</Id>
+					<Name><![CDATA[map_text_71]]></Name>
+					<X>561.4</X><Y>566.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5632,20 +6436,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(1)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000282</Id>
-					<Name><![CDATA[oval59]]></Name>
-					<X>518.5</X><Y>272</Y>
+					<Id>1796000000072</Id>
+					<Name><![CDATA[map_oval_72]]></Name>
+					<X>527.6</X><Y>405.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5658,16 +6462,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>14</RadiusX>
-					<RadiusY>14</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
-					<FillColor>-3659736</FillColor>
+					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000283</Id>
-					<Name><![CDATA[text60]]></Name>
-					<X>518.5</X><Y>244</Y>
+					<Id>1796000000073</Id>
+					<Name><![CDATA[map_text_73]]></Name>
+					<X>527.6</X><Y>387.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5676,19 +6480,19 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-6286316</Color>
-					<Text><![CDATA[Bldg 3 - MAILROOM]]></Text>
+					<Color>-16764276</Color>
+					<Text><![CDATA[Bldg 3]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000284</Id>
-					<Name><![CDATA[text61]]></Name>
-					<X>518.5</X><Y>287</Y>
+					<Id>1796000000074</Id>
+					<Name><![CDATA[map_text_74]]></Name>
+					<X>527.6</X><Y>416.2</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5697,20 +6501,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(2)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000285</Id>
-					<Name><![CDATA[oval62]]></Name>
-					<X>854</X><Y>206</Y>
+					<Id>1796000000075</Id>
+					<Name><![CDATA[map_oval_75]]></Name>
+					<X>628.8</X><Y>270.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5723,16 +6527,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000286</Id>
-					<Name><![CDATA[text63]]></Name>
-					<X>854</X><Y>178</Y>
+					<Id>1796000000076</Id>
+					<Name><![CDATA[map_text_76]]></Name>
+					<X>628.8</X><Y>252.89999999999998</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5742,18 +6546,18 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16764276</Color>
-					<Text><![CDATA[Bldg 4 - Student Life]]></Text>
+					<Text><![CDATA[Bldg 4]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000287</Id>
-					<Name><![CDATA[text64]]></Name>
-					<X>854</X><Y>221</Y>
+					<Id>1796000000077</Id>
+					<Name><![CDATA[map_text_77]]></Name>
+					<X>628.8</X><Y>281.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5762,20 +6566,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(3)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000288</Id>
-					<Name><![CDATA[oval65]]></Name>
-					<X>367.8</X><Y>624</Y>
+					<Id>1796000000078</Id>
+					<Name><![CDATA[map_oval_78]]></Name>
+					<X>443.1</X><Y>583.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5788,16 +6592,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000289</Id>
-					<Name><![CDATA[text66]]></Name>
-					<X>367.8</X><Y>596</Y>
+					<Id>1796000000079</Id>
+					<Name><![CDATA[map_text_79]]></Name>
+					<X>443.1</X><Y>605.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5807,18 +6611,18 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16764276</Color>
-					<Text><![CDATA[Bldg 5 - Arts]]></Text>
+					<Text><![CDATA[Bldg 5]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000290</Id>
-					<Name><![CDATA[text67]]></Name>
-					<X>367.8</X><Y>639</Y>
+					<Id>1796000000080</Id>
+					<Name><![CDATA[map_text_80]]></Name>
+					<X>443.1</X><Y>567.5</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5827,20 +6631,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(4)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000291</Id>
-					<Name><![CDATA[oval68]]></Name>
-					<X>757.2</X><Y>266.5</Y>
+					<Id>1796000000081</Id>
+					<Name><![CDATA[map_oval_81]]></Name>
+					<X>564.1</X><Y>338.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5853,16 +6657,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000292</Id>
-					<Name><![CDATA[text69]]></Name>
-					<X>757.2</X><Y>238.5</Y>
+					<Id>1796000000082</Id>
+					<Name><![CDATA[map_text_82]]></Name>
+					<X>564.1</X><Y>320.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5872,18 +6676,18 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16764276</Color>
-					<Text><![CDATA[Bldg 6 - ACCESS]]></Text>
+					<Text><![CDATA[Bldg 6]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000293</Id>
-					<Name><![CDATA[text70]]></Name>
-					<X>757.2</X><Y>281.5</Y>
+					<Id>1796000000083</Id>
+					<Name><![CDATA[map_text_83]]></Name>
+					<X>564.1</X><Y>349.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5892,20 +6696,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(5)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000294</Id>
-					<Name><![CDATA[oval71]]></Name>
-					<X>249</X><Y>272</Y>
+					<Id>1796000000084</Id>
+					<Name><![CDATA[map_oval_84]]></Name>
+					<X>446.2</X><Y>409.3</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5918,16 +6722,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000295</Id>
-					<Name><![CDATA[text72]]></Name>
-					<X>249</X><Y>244</Y>
+					<Id>1796000000085</Id>
+					<Name><![CDATA[map_text_85]]></Name>
+					<X>446.2</X><Y>391.3</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5937,18 +6741,18 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16764276</Color>
-					<Text><![CDATA[Bldg 7 - English / Math]]></Text>
+					<Text><![CDATA[Bldg 7]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000296</Id>
-					<Name><![CDATA[text73]]></Name>
-					<X>249</X><Y>287</Y>
+					<Id>1796000000086</Id>
+					<Name><![CDATA[map_text_86]]></Name>
+					<X>446.2</X><Y>420.3</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5957,20 +6761,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(6)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000297</Id>
-					<Name><![CDATA[oval74]]></Name>
-					<X>150</X><Y>272</Y>
+					<Id>1796000000087</Id>
+					<Name><![CDATA[map_oval_87]]></Name>
+					<X>557.9</X><Y>168.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -5983,16 +6787,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000298</Id>
-					<Name><![CDATA[text75]]></Name>
-					<X>150</X><Y>244</Y>
+					<Id>1796000000088</Id>
+					<Name><![CDATA[map_text_88]]></Name>
+					<X>557.9</X><Y>150.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6005,15 +6809,15 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Text><![CDATA[Bldg 8]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000299</Id>
-					<Name><![CDATA[text76]]></Name>
-					<X>150</X><Y>287</Y>
+					<Id>1796000000089</Id>
+					<Name><![CDATA[map_text_89]]></Name>
+					<X>557.9</X><Y>179.0</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6022,20 +6826,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(7)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000300</Id>
-					<Name><![CDATA[oval77]]></Name>
-					<X>95</X><Y>151</Y>
+					<Id>1796000000090</Id>
+					<Name><![CDATA[map_oval_90]]></Name>
+					<X>328.3</X><Y>368.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6048,16 +6852,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000301</Id>
-					<Name><![CDATA[text78]]></Name>
-					<X>95</X><Y>123</Y>
+					<Id>1796000000091</Id>
+					<Name><![CDATA[map_text_91]]></Name>
+					<X>328.3</X><Y>350.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6070,15 +6874,15 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Text><![CDATA[Bldg 9]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000302</Id>
-					<Name><![CDATA[text79]]></Name>
-					<X>95</X><Y>166</Y>
+					<Id>1796000000092</Id>
+					<Name><![CDATA[map_text_92]]></Name>
+					<X>328.3</X><Y>379.4</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6087,20 +6891,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(8)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000303</Id>
-					<Name><![CDATA[oval80]]></Name>
-					<X>95</X><Y>503</Y>
+					<Id>1796000000093</Id>
+					<Name><![CDATA[map_oval_93]]></Name>
+					<X>351.2</X><Y>459.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6113,16 +6917,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000304</Id>
-					<Name><![CDATA[text81]]></Name>
-					<X>95</X><Y>475</Y>
+					<Id>1796000000094</Id>
+					<Name><![CDATA[map_text_94]]></Name>
+					<X>351.2</X><Y>441.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6132,18 +6936,18 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16764276</Color>
-					<Text><![CDATA[Bldg A - Science]]></Text>
+					<Text><![CDATA[Bldg A (Science)]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000305</Id>
-					<Name><![CDATA[text82]]></Name>
-					<X>95</X><Y>518</Y>
+					<Id>1796000000095</Id>
+					<Name><![CDATA[map_text_95]]></Name>
+					<X>351.2</X><Y>470.7</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6152,372 +6956,20 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
 					<TextCode><![CDATA[buildingText(9)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Oval>
-					<Id>1762800000306</Id>
-					<Name><![CDATA[oval83]]></Name>
-					<X>793.5</X><Y>448</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000307</Id>
-					<Name><![CDATA[oval84]]></Name>
-					<X>793.5</X><Y>310.5</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000308</Id>
-					<Name><![CDATA[oval85]]></Name>
-					<X>793.5</X><Y>585.5</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000309</Id>
-					<Name><![CDATA[oval86]]></Name>
-					<X>546</X><Y>310.5</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000310</Id>
-					<Name><![CDATA[oval87]]></Name>
-					<X>634</X><Y>585.5</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000311</Id>
-					<Name><![CDATA[oval88]]></Name>
-					<X>367.8</X><Y>585.5</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000312</Id>
-					<Name><![CDATA[oval89]]></Name>
-					<X>304</X><Y>310.5</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000313</Id>
-					<Name><![CDATA[oval90]]></Name>
-					<X>304</X><Y>585.5</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000314</Id>
-					<Name><![CDATA[oval91]]></Name>
-					<X>304</X><Y>448</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000315</Id>
-					<Name><![CDATA[oval92]]></Name>
-					<X>799</X><Y>250</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000316</Id>
-					<Name><![CDATA[oval93]]></Name>
-					<X>238</X><Y>310.5</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000317</Id>
-					<Name><![CDATA[oval94]]></Name>
-					<X>161</X><Y>250</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000318</Id>
-					<Name><![CDATA[oval95]]></Name>
-					<X>183</X><Y>514</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000319</Id>
-					<Name><![CDATA[oval96]]></Name>
-					<X>106</X><Y>338</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000320</Id>
-					<Name><![CDATA[oval97]]></Name>
-					<X>95</X><Y>613</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000321</Id>
-					<Name><![CDATA[oval98]]></Name>
-					<X>56.5</X><Y>712</Y>
-					<Label><X>0</X><Y>-10</Y></Label>
-					<PublicFlag>true</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
-					<EmbeddedIcon>false</EmbeddedIcon>
-					<Z>0</Z>
-					<ZHeight>1</ZHeight>
-					<LineWidth>1</LineWidth>
-					<LineColor>-10855846</LineColor>
-					<LineMaterial>null</LineMaterial>
-					<LineStyle>SOLID</LineStyle>
-					<RadiusX>3</RadiusX>
-					<RadiusY>3</RadiusY>
-					<Rotation>0.0</Rotation>
-					<FillColor>-10855846</FillColor>
-					<FillMaterial>null</FillMaterial>
-				</Oval>
-				<Oval>
-					<Id>1762800000322</Id>
-					<Name><![CDATA[oval99]]></Name>
-					<X>210.5</X><Y>167.5</Y>
+					<Id>1796000000096</Id>
+					<Name><![CDATA[map_oval_96]]></Name>
+					<X>489.4</X><Y>218.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6530,16 +6982,16 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<LineColor>-1</LineColor>
 					<LineMaterial>null</LineMaterial>
 					<LineStyle>SOLID</LineStyle>
-					<RadiusX>11</RadiusX>
-					<RadiusY>11</RadiusY>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
 					<Rotation>0.0</Rotation>
 					<FillColor>-16758854</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Oval>
 				<Text>
-					<Id>1762800000323</Id>
-					<Name><![CDATA[text100]]></Name>
-					<X>210.5</X><Y>139.5</Y>
+					<Id>1796000000097</Id>
+					<Name><![CDATA[map_text_97]]></Name>
+					<X>489.4</X><Y>200.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6549,18 +7001,18 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16764276</Color>
-					<Text><![CDATA[Bldg J - Justice]]></Text>
+					<Text><![CDATA[Bldg 20]]></Text>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>11</Size>
+						<Size>10</Size>
 						<Style>1</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
 				<Text>
-					<Id>1762800000324</Id>
-					<Name><![CDATA[text101]]></Name>
-					<X>210.5</X><Y>182.5</Y>
+					<Id>1796000000098</Id>
+					<Name><![CDATA[map_text_98]]></Name>
+					<X>489.4</X><Y>229.9</Y>
 					<Label><X>0</X><Y>-10</Y></Label>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -6569,12 +7021,731 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					<EmbeddedIcon>false</EmbeddedIcon>
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
-					<Color>-12829636</Color>
+					<Color>-12171706</Color>
 					<Text><![CDATA[]]></Text>
-					<TextCode><![CDATA[buildingText(26)]]></TextCode>
+					<TextCode><![CDATA[buildingText(10)]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
-						<Size>9</Size>
+						<Size>8</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000099</Id>
+					<Name><![CDATA[map_oval_99]]></Name>
+					<X>707.3</X><Y>167.4</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-16758854</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000100</Id>
+					<Name><![CDATA[map_text_100]]></Name>
+					<X>707.3</X><Y>149.4</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-16764276</Color>
+					<Text><![CDATA[Bldg 33]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>10</Size>
+						<Style>1</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Text>
+					<Id>1796000000101</Id>
+					<Name><![CDATA[map_text_101]]></Name>
+					<X>707.3</X><Y>178.4</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-12171706</Color>
+					<Text><![CDATA[]]></Text>
+					<TextCode><![CDATA[buildingText(11)]]></TextCode>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000102</Id>
+					<Name><![CDATA[map_oval_102]]></Name>
+					<X>556.5</X><Y>456.0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000103</Id>
+					<Name><![CDATA[map_oval_103]]></Name>
+					<X>556.5</X><Y>413.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000104</Id>
+					<Name><![CDATA[map_oval_104]]></Name>
+					<X>556.5</X><Y>498.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000105</Id>
+					<Name><![CDATA[map_oval_105]]></Name>
+					<X>480.0</X><Y>413.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000106</Id>
+					<Name><![CDATA[map_oval_106]]></Name>
+					<X>507.2</X><Y>498.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000107</Id>
+					<Name><![CDATA[map_oval_107]]></Name>
+					<X>424.9</X><Y>498.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000108</Id>
+					<Name><![CDATA[map_oval_108]]></Name>
+					<X>405.2</X><Y>413.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000109</Id>
+					<Name><![CDATA[map_oval_109]]></Name>
+					<X>405.2</X><Y>498.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000110</Id>
+					<Name><![CDATA[map_oval_110]]></Name>
+					<X>405.2</X><Y>456.0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000111</Id>
+					<Name><![CDATA[map_oval_111]]></Name>
+					<X>558.2</X><Y>394.8</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000112</Id>
+					<Name><![CDATA[map_oval_112]]></Name>
+					<X>384.8</X><Y>413.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000113</Id>
+					<Name><![CDATA[map_oval_113]]></Name>
+					<X>361.0</X><Y>394.8</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000114</Id>
+					<Name><![CDATA[map_oval_114]]></Name>
+					<X>367.8</X><Y>476.4</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000115</Id>
+					<Name><![CDATA[map_oval_115]]></Name>
+					<X>344.0</X><Y>422.0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000116</Id>
+					<Name><![CDATA[map_oval_116]]></Name>
+					<X>289.6</X><Y>449.9</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000117</Id>
+					<Name><![CDATA[map_oval_117]]></Name>
+					<X>282.8</X><Y>214.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000118</Id>
+					<Name><![CDATA[map_oval_118]]></Name>
+					<X>489.5</X><Y>258.8</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000119</Id>
+					<Name><![CDATA[map_oval_119]]></Name>
+					<X>580.3</X><Y>258.8</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-9539986</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>2</RadiusX>
+					<RadiusY>2</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-9539986</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Oval>
+					<Id>1796000000120</Id>
+					<Name><![CDATA[map_oval_120]]></Name>
+					<X>326.8</X><Y>201.1</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>5</RadiusX>
+					<RadiusY>5</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-13418155</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000121</Id>
+					<Name><![CDATA[map_text_121]]></Name>
+					<X>326.8</X><Y>210.1</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-13418155</Color>
+					<Text><![CDATA[B1]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000122</Id>
+					<Name><![CDATA[map_oval_122]]></Name>
+					<X>327.7</X><Y>170.0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>5</RadiusX>
+					<RadiusY>5</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-13418155</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000123</Id>
+					<Name><![CDATA[map_text_123]]></Name>
+					<X>327.7</X><Y>179.0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-13418155</Color>
+					<Text><![CDATA[B2]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000124</Id>
+					<Name><![CDATA[map_oval_124]]></Name>
+					<X>236.4</X><Y>165.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>5</RadiusX>
+					<RadiusY>5</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-13418155</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000125</Id>
+					<Name><![CDATA[map_text_125]]></Name>
+					<X>236.4</X><Y>174.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-13418155</Color>
+					<Text><![CDATA[B3]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000126</Id>
+					<Name><![CDATA[map_oval_126]]></Name>
+					<X>233.3</X><Y>196.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>5</RadiusX>
+					<RadiusY>5</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-13418155</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000127</Id>
+					<Name><![CDATA[map_text_127]]></Name>
+					<X>233.3</X><Y>205.5</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-13418155</Color>
+					<Text><![CDATA[B4]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000128</Id>
+					<Name><![CDATA[map_oval_128]]></Name>
+					<X>273.9</X><Y>196.1</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>5</RadiusX>
+					<RadiusY>5</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-13418155</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000129</Id>
+					<Name><![CDATA[map_text_129]]></Name>
+					<X>273.9</X><Y>205.1</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-13418155</Color>
+					<Text><![CDATA[B5]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000130</Id>
+					<Name><![CDATA[map_oval_130]]></Name>
+					<X>278.0</X><Y>166.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>5</RadiusX>
+					<RadiusY>5</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-13418155</FillColor>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000131</Id>
+					<Name><![CDATA[map_text_131]]></Name>
+					<X>278.0</X><Y>175.6</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-13418155</Color>
+					<Text><![CDATA[B6]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
 						<Style>0</Style>
 					</Font>
 					<Alignment>CENTER</Alignment>
@@ -9087,6 +10258,153 @@ postToTwin(sb.toString(), twinUrl);]]></Body>
 					</Font>
 					<Alignment>CENTER</Alignment>
 				</Text>
+				<Oval>
+					<Id>1796000000132</Id>
+					<Name><![CDATA[uav_oval_132]]></Name>
+					<X>0</X><Y>0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<XCode><![CDATA[dronePx(0)]]></XCode>
+					<YCode><![CDATA[dronePy(0)]]></YCode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-15817239</FillColor>
+					<FillColorCode><![CDATA[droneColor(0)]]></FillColorCode>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000133</Id>
+					<Name><![CDATA[map_text_133]]></Name>
+					<X>0</X><Y>0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<XCode><![CDATA[dronePx(0)]]></XCode>
+					<YCode><![CDATA[dronePy(0) - 5]]></YCode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-1</Color>
+					<Text><![CDATA[]]></Text>
+					<TextCode><![CDATA[droneLabel(0)]]></TextCode>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>1</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000134</Id>
+					<Name><![CDATA[uav_oval_134]]></Name>
+					<X>0</X><Y>0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<XCode><![CDATA[dronePx(1)]]></XCode>
+					<YCode><![CDATA[dronePy(1)]]></YCode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-15817239</FillColor>
+					<FillColorCode><![CDATA[droneColor(1)]]></FillColorCode>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000135</Id>
+					<Name><![CDATA[map_text_135]]></Name>
+					<X>0</X><Y>0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<XCode><![CDATA[dronePx(1)]]></XCode>
+					<YCode><![CDATA[dronePy(1) - 5]]></YCode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-1</Color>
+					<Text><![CDATA[]]></Text>
+					<TextCode><![CDATA[droneLabel(1)]]></TextCode>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>1</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
+				<Oval>
+					<Id>1796000000136</Id>
+					<Name><![CDATA[uav_oval_136]]></Name>
+					<X>0</X><Y>0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<XCode><![CDATA[dronePx(2)]]></XCode>
+					<YCode><![CDATA[dronePy(2)]]></YCode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<ZHeight>1</ZHeight>
+					<LineWidth>1</LineWidth>
+					<LineColor>-1</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineStyle>SOLID</LineStyle>
+					<RadiusX>8</RadiusX>
+					<RadiusY>8</RadiusY>
+					<Rotation>0.0</Rotation>
+					<FillColor>-15817239</FillColor>
+					<FillColorCode><![CDATA[droneColor(2)]]></FillColorCode>
+					<FillMaterial>null</FillMaterial>
+				</Oval>
+				<Text>
+					<Id>1796000000137</Id>
+					<Name><![CDATA[map_text_137]]></Name>
+					<X>0</X><Y>0</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<XCode><![CDATA[dronePx(2)]]></XCode>
+					<YCode><![CDATA[dronePy(2) - 5]]></YCode>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-1</Color>
+					<Text><![CDATA[]]></Text>
+					<TextCode><![CDATA[droneLabel(2)]]></TextCode>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>8</Size>
+						<Style>1</Style>
+					</Font>
+					<Alignment>CENTER</Alignment>
+				</Text>
 				<Text>
 					<Id>1762800000429</Id>
 					<Name><![CDATA[text206]]></Name>
@@ -9411,6 +10729,8 @@ public int pathIdx = 0;
 public int edgeFrom = -1, edgeTo = -1;       // walkway segment the robot is on (for crowding)
 public double waitUntil = 0;
 public double depletedSince = 0;
+public int homeDockNode = -1;
+public boolean goingToPickup = false;
 
 public void setPhase(String p) {
     phase = p;
@@ -9438,8 +10758,15 @@ public void startTrip(java.util.ArrayList<Main.MailItem> load) {
     cargo.addAll(load);
     for (Main.MailItem m : load) { m.status = 3; m.loadedAt = time(); }
     trips++;
-    waitUntil = time() + main.loadSecondsBase + main.loadSecondsPerItem * load.size();
-    setPhase("Loading");
+    if (curNode != main.depotNode) {
+        goingToPickup = true;
+        goTo(main.depotNode);
+        setPhase("InTransit");
+    } else {
+        goingToPickup = false;
+        waitUntil = time() + main.loadSecondsBase + main.loadSecondsPerItem * load.size();
+        setPhase("Loading");
+    }
 }
 
 void finishLoading() { planStops(); nextStop(); }
@@ -9461,8 +10788,9 @@ void planStops() {
 
 void nextStop() {
     if (stops.isEmpty()) {
-        if (curNode == main.depotNode) finishTrip();
-        else { goTo(main.depotNode); setPhase("Returning"); }
+        int retNode = homeDockNode >= 0 ? homeDockNode : main.depotNode;
+        if (curNode == retNode) finishTrip();
+        else { goTo(retNode); setPhase("Returning"); }
     } else {
         goTo(stops.get(0));
         setPhase("InTransit");
@@ -9499,7 +10827,7 @@ int countFor(int node) { int c = 0; for (Main.MailItem m : cargo) if (m.dest == 
 void finishTrip() {
     for (Main.MailItem m : cargo) main.returnToOutbox(m);
     cargo.clear();
-    if (battery <= main.chargingThresholdPct + 10) main.requestCharge(this);
+    if (battery < 85.0) main.requestCharge(this);
     else setPhase("Idle");
 }
 
@@ -9512,14 +10840,20 @@ public void goTo(int node) {
 void towHome() {
     for (Main.MailItem m : cargo) main.returnToOutbox(m);
     cargo.clear(); stops.clear(); path.clear(); pathIdx = 0;
-    curNode = main.depotNode; posX = main.nodeX[curNode]; posY = main.nodeY[curNode];
+    goingToPickup = false;
+    curNode = homeDockNode >= 0 ? homeDockNode : main.depotNode;
+    posX = main.nodeX[curNode]; posY = main.nodeY[curNode];
     edgeFrom = -1; edgeTo = -1;
     main.requestCharge(this);
 }
 
 void arrive() {
     edgeFrom = -1; edgeTo = -1;
-    if (phase.equals("InTransit")) startHandoff();
+    if (goingToPickup) {
+        goingToPickup = false;
+        waitUntil = time() + main.loadSecondsBase + main.loadSecondsPerItem * cargo.size();
+        setPhase("Loading");
+    } else if (phase.equals("InTransit")) startHandoff();
     else if (phase.equals("Returning")) finishTrip();
 }
 
@@ -9548,6 +10882,37 @@ void move(double dt) {
         double dx = main.nodeX[target] - posX, dy = main.nodeY[target] - posY;
         double d = Math.hypot(dx, dy);
         if (d > 1e-6) headingRad = Math.atan2(dx, dy);       // 3D twin: heading 0 faces +z
+        // Safe following-distance yielding behind same-direction AMRs & nearby pedestrians
+        if (d > 1e-6) {
+            double ux = dx / d, uy = dy / d;
+            for (int ri = 0; ri < main.rovers.size(); ri++) {
+                Rover other = main.rovers.get(ri);
+                if (other == this || !other.isTraveling()) continue;
+                double ox = other.posX - posX, oy = other.posY - posY;
+                double ahead = ox * ux + oy * uy;
+                double lat = Math.abs(ox * (-uy) + oy * ux);
+                double sameDir = Math.sin(headingRad) * Math.sin(other.headingRad)
+                               + Math.cos(headingRad) * Math.cos(other.headingRad);
+                if (sameDir > 0.5 && lat < 2.0 && ((ahead > 0.05 && ahead < 4.5) || (Math.abs(ahead) <= 0.05 && roverName.compareTo(other.roverName) > 0))) {
+                    if (ahead < 2.4) { f = 0.0; break; }
+                    f = Math.min(f, (ahead - 2.4) / 2.1);
+                }
+            }
+            if (f > 0.35) {
+                for (int wi = 0; wi < main.walkers.size(); wi++) {
+                    Walker w = main.walkers.get(wi);
+                    if (!w.active) continue;
+                    double wx = w.posX - posX, wy = w.posY - posY;
+                    double ahead = wx * ux + wy * uy;
+                    double lat = Math.abs(wx * (-uy) + wy * ux);
+                    if (ahead > 0.0 && ahead < 2.5 && lat < 1.2) {
+                        f = Math.min(f, 0.35);
+                        break;
+                    }
+                }
+            }
+        }
+        if (f <= 1e-6) { speedNow = 0; break; }
         double reach = budget * f;
         if (d <= reach) {
             posX = main.nodeX[target]; posY = main.nodeY[target];
@@ -10363,7 +11728,7 @@ public void step(double dt) {
 				<StatechartElement Class="State" ParentState="ROOT_NODE">
 					<Id>1795489079267</Id>
 					<Name><![CDATA[Depleted]]></Name>
-					<X>500</X><Y>350</Y>
+					<X>720</X><Y>350</Y>
 					<Label><X>10</X><Y>10</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -10375,7 +11740,7 @@ public void step(double dt) {
 				<StatechartElement Class="Transition" ParentState="ROOT_NODE">
 					<Id>1795489079269</Id>
 					<Name><![CDATA[go_fromDepleted]]></Name>
-					<X>575</X><Y>350</Y>
+					<X>795</X><Y>350</Y>
 					<Label><X>5</X><Y>-40</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -10383,8 +11748,8 @@ public void step(double dt) {
 					<Points>
 						<Point><X>0</X><Y>0</Y></Point>
 						<Point><X>0</X><Y>-30</Y></Point>
-						<Point><X>105</X><Y>-30</Y></Point>
-						<Point><X>105</X><Y>-240</Y></Point>
+						<Point><X>-335</X><Y>-30</Y></Point>
+						<Point><X>-335</X><Y>-240</Y></Point>
 					</Points>
 					<IconOffset>20.0</IconOffset>
 					<Properties Source="1795489079267" Target="1762800000015" Trigger="message">
@@ -10414,8 +11779,8 @@ public void step(double dt) {
 					<ShowLabel>true</ShowLabel>
 					<Points>
 						<Point><X>0</X><Y>0</Y></Point>
-						<Point><X>-140</X><Y>0</Y></Point>
-						<Point><X>-140</X><Y>240</Y></Point>
+						<Point><X>335</X><Y>0</Y></Point>
+						<Point><X>335</X><Y>240</Y></Point>
 					</Points>
 					<IconOffset>20.0</IconOffset>
 					<Properties Source="1762800000015" Target="1795489079267" Trigger="timeout">
@@ -11119,7 +12484,7 @@ public void step(double dt) {
 				<Parameter>
 					<ParameterName><![CDATA[calibTargetKey]]></ParameterName>
 				</Parameter>
-			<Parameter><ParameterName><![CDATA[urgentSharePct]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[slaUrgentMin]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[depletedRescueMinutes]]></ParameterName></Parameter></Parameters>
+			<Parameter><ParameterName><![CDATA[urgentSharePct]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[slaUrgentMin]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[depletedRescueMinutes]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[ppoPolicyFile]]></ParameterName></Parameter></Parameters>
 			<PresentationProperties>
 				<EnableZoomAndPanning>true</EnableZoomAndPanning>
 				<ExecutionMode><![CDATA[realTimeScaled]]></ExecutionMode>
@@ -15924,7 +17289,7 @@ Results: one row per run in output/exp_sensitivity_battery.csv (next to the mode
 			<RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
 			<CustomGeneratorCode>new Random()</CustomGeneratorCode>
 			<AfterSimulationRunCode><![CDATA[root.appendRow("exp_compare_runs.csv");
-policyToRun = (policyToRun + 1) % 3;   // next Run uses the next policy
+policyToRun = (policyToRun + 1) % 4;   // next Run uses the next policy (0 baseline, 1 batching, 2 Q-learning, 3 PPO)
 crKmDS.add(root.dispatchPolicy, root.totalRobotKm());
 crHoursDS.add(root.dispatchPolicy, root.avgHoursToLocker());
 crCostDS.add(root.dispatchPolicy, root.monthlyCost());
@@ -16075,9 +17440,9 @@ crSameDayDS.add(root.dispatchPolicy, root.sameDayPctAll());]]></AfterSimulationR
 					<Z>0</Z>
 					<Rotation>0.0</Rotation>
 					<Color>-16777216</Color>
-					<Text><![CDATA[2. COMPARE RUNS - baseline vs batching vs Q-learning
+					<Text><![CDATA[2. COMPARE RUNS - baseline vs batching vs Q-learning vs PPO
 
-Press Run 3 times: run 1 = baseline (0), run 2 = batching (1), run 3 = Q-learning (2).
+Press Run 4 times: run 1 = baseline (0), run 2 = batching (1), run 3 = Q-learning (2), run 4 = PPO (3).
 Same random seed, so the three policies see exactly the same mail.
 Results: one row per run in output/exp_compare_runs.csv (next to the model). Runs in virtual time, no animation.]]></Text>
 					<Font>
@@ -16101,7 +17466,7 @@ Results: one row per run in output/exp_compare_runs.csv (next to the model). Run
 					<Rotation>0.0</Rotation>
 					<Color>-16777216</Color>
 					<Text><![CDATA[]]></Text>
-					<TextCode><![CDATA["Runs done: " + crKmDS.size() + "     NEXT RUN: " + (policyToRun == 0 ? "0 = baseline" : policyToRun == 1 ? "1 = batching" : "2 = Q-learning") + "     (x axis: 0 baseline, 1 batching, 2 Q-learning)"]]></TextCode>
+					<TextCode><![CDATA["Runs done: " + crKmDS.size() + "     NEXT RUN: " + (policyToRun == 0 ? "0 = baseline" : policyToRun == 1 ? "1 = batching" : policyToRun == 2 ? "2 = Q-learning" : "3 = PPO") + "     (x axis: 0 baseline, 1 batching, 2 Q-learning, 3 PPO)"]]></TextCode>
 					<Font>
 						<Name>SansSerif</Name>
 						<Size>15</Size>
@@ -16684,7 +18049,7 @@ Results: one row per run in output/exp_compare_runs.csv (next to the model). Run
 				<Parameter>
 					<ParameterName><![CDATA[calibTargetKey]]></ParameterName>
 				</Parameter>
-			<Parameter><ParameterName><![CDATA[urgentSharePct]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[slaUrgentMin]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[depletedRescueMinutes]]></ParameterName></Parameter></Parameters>			
+			<Parameter><ParameterName><![CDATA[urgentSharePct]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[slaUrgentMin]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[depletedRescueMinutes]]></ParameterName></Parameter><Parameter><ParameterName><![CDATA[ppoPolicyFile]]></ParameterName></Parameter></Parameters>			
 			<PresentationProperties>
 				<EnableZoomAndPanning>true</EnableZoomAndPanning>
 				<EnableDeveloperPanel>true</EnableDeveloperPanel>

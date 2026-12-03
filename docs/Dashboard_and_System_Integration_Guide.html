@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MDC North Campus Mail Robots — Dashboard &amp; System Integration Guide</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.55in 0.6in 0.6in 0.6in;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    color: #172433;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+    line-height: 1.48;
+    font-size: 10.2pt;
+  }
+  .hero {
+    background: linear-gradient(135deg, #002b5c 0%, #004e98 65%, #0b6ec7 100%);
+    color: #ffffff;
+    padding: 22px 26px 20px 26px;
+    border-radius: 6px;
+    border-bottom: 4px solid #f4a21d;
+    margin-bottom: 18px;
+  }
+  .hero .eyebrow {
+    font-size: 8.5pt;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    color: #b7d7f7;
+    font-weight: 700;
+    margin-bottom: 5px;
+  }
+  .hero h1 {
+    margin: 0 0 6px 0;
+    font-size: 19pt;
+    letter-spacing: 0.3px;
+    line-height: 1.2;
+  }
+  .hero p {
+    margin: 0;
+    font-size: 10pt;
+    color: #e4f0fc;
+  }
+  .meta-strip {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+  .meta-pill {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  h2 {
+    color: #003366;
+    font-size: 13pt;
+    border-bottom: 2px solid #004e98;
+    padding-bottom: 4px;
+    margin: 18px 0 10px 0;
+    page-break-after: avoid;
+  }
+  h3 {
+    color: #0b4f8c;
+    font-size: 10.8pt;
+    margin: 12px 0 5px 0;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 8px 0; }
+  ul, ol { margin: 4px 0 10px 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+
+  .card {
+    background: #f7faff;
+    border: 1px solid #c9ddf2;
+    border-left: 4px solid #004e98;
+    border-radius: 4px;
+    padding: 11px 14px;
+    margin-bottom: 12px;
+    page-break-inside: avoid;
+  }
+  .card.green {
+    background: #f4fbf7;
+    border-color: #bfe3cc;
+    border-left-color: #198754;
+  }
+  .card.amber {
+    background: #fffaf0;
+    border-color: #f3d79b;
+    border-left-color: #d98200;
+  }
+  .card-title {
+    font-weight: 700;
+    color: #003366;
+    font-size: 10.6pt;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 7.8pt;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .badge-blue { background: #dcebfa; color: #003d7a; }
+  .badge-green { background: #d4f1e0; color: #0f5c35; }
+  .badge-amber { background: #fdecc8; color: #8a5100; }
+
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 10px 0 14px 0;
+    page-break-inside: avoid;
+  }
+  .kpi-box {
+    border: 1px solid #c9ddf2;
+    border-top: 3px solid #004e98;
+    border-radius: 4px;
+    padding: 8px 10px;
+    background: #ffffff;
+  }
+  .kpi-label {
+    font-size: 7.8pt;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #52657a;
+    font-weight: 700;
+  }
+  .kpi-val {
+    font-size: 13.5pt;
+    font-weight: 800;
+    color: #002b5c;
+    margin: 2px 0;
+    font-family: Consolas, "Courier New", monospace;
+  }
+  .kpi-sub {
+    font-size: 8pt;
+    color: #5b6d80;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 12px 0;
+    font-size: 9.2pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: #003366;
+    color: #ffffff;
+    text-align: left;
+    padding: 6px 8px;
+    font-weight: 700;
+    font-size: 8.6pt;
+    letter-spacing: 0.3px;
+  }
+  td {
+    border: 1px solid #d5e2ef;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #f8fbff; }
+  .mono {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 8.8pt;
+    background: #eef4fa;
+    padding: 1px 4px;
+    border-radius: 3px;
+    color: #0a3666;
+  }
+  .code-block {
+    background: #102033;
+    color: #e6f1ff;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 8.7pt;
+    padding: 9px 12px;
+    border-radius: 4px;
+    margin: 6px 0 10px 0;
+    white-space: pre-wrap;
+    line-height: 1.45;
+    page-break-inside: avoid;
+  }
+  .arch-wrap {
+    background: #f9fbfe;
+    border: 1px solid #c9ddf2;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 8px 0 14px 0;
+    text-align: center;
+    page-break-inside: avoid;
+  }
+  .page-break { page-break-before: always; }
+  .footer {
+    margin-top: 16px;
+    padding-top: 8px;
+    border-top: 1px solid #d5e2ef;
+    font-size: 8.2pt;
+    color: #5e7185;
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="eyebrow">Miami Dade College &bull; Simulation for Applied AI &bull; Option 2 Campus Courier</div>
+  <h1>North Campus Mail Robots: Dashboard &amp; System Integration Guide</h1>
+  <p>A plain-English, tab-by-tab walkthrough showing how AnyLogic (DES + ABM), Reinforcement Learning (Q-Learning &amp; PPO), the 3D Digital Twin, and the 5-Tab Streamlit Dashboard work together.</p>
+  <div class="meta-strip">
+    <span class="meta-pill">193 Calibrated AnyLogic Runs</span>
+    <span class="meta-pill">8/8 Final CSV Exports</span>
+    <span class="meta-pill">3/3 RL Policy Files</span>
+    <span class="meta-pill">Live 3D Twin Bridge (Port 3000 &rarr; 8501)</span>
+  </div>
+</div>
+
+<h2>1. How All Four Components Connect</h2>
+<p>Our project combines four specialized layers into one closed-loop Digital Twin system. Understanding the <strong>two data paths</strong> below makes the entire dashboard immediately clear:</p>
+
+<div class="arch-wrap">
+  <svg width="690" height="175" viewBox="0 0 690 175" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#004e98" />
+      </marker>
+      <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#198754" />
+      </marker>
+    </defs>
+
+    <!-- Box 1: AnyLogic -->
+    <rect x="8" y="14" width="160" height="72" rx="6" fill="#eef5fc" stroke="#004e98" stroke-width="2"/>
+    <text x="88" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#002b5c">1. AnyLogic 8.9</text>
+    <text x="88" y="50" text-anchor="middle" font-size="9" fill="#324a62">DES Mailroom (3 clerks)</text>
+    <text x="88" y="63" text-anchor="middle" font-size="9" fill="#324a62">ABM 6 AMRs + 3 UAVs</text>
+    <text x="88" y="76" text-anchor="middle" font-size="8.5" font-weight="600" fill="#0b6ec7">Ricardo + Jorge Prototype</text>
+
+    <!-- Box 2: 3D Digital Twin -->
+    <rect x="255" y="14" width="175" height="72" rx="6" fill="#edf9f2" stroke="#198754" stroke-width="2"/>
+    <text x="342" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#0f5c35">2. 3D Digital Twin</text>
+    <text x="342" y="50" text-anchor="middle" font-size="9" fill="#2c4e3c">Node.js + Three.js OSM CAD</text>
+    <text x="342" y="63" text-anchor="middle" font-size="9" fill="#2c4e3c">http://localhost:3000</text>
+    <text x="342" y="76" text-anchor="middle" font-size="8.5" font-weight="600" fill="#198754">Jorge (Live Spatial Twin)</text>
+
+    <!-- Box 3: RL Models -->
+    <rect x="8" y="104" width="160" height="60" rx="6" fill="#fff8eb" stroke="#d98200" stroke-width="2"/>
+    <text x="88" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#7c4700">3. RL Policies (Python)</text>
+    <text x="88" y="139" text-anchor="middle" font-size="9" fill="#5e4522">Q-Learning &amp; PPO (SB3)</text>
+    <text x="88" y="153" text-anchor="middle" font-size="8.5" font-weight="600" fill="#b36b00">Jordan (rl_models/*.json)</text>
+
+    <!-- Box 4: Calibrated CSVs -->
+    <rect x="255" y="104" width="175" height="60" rx="6" fill="#f3f7fc" stroke="#5b7ea6" stroke-width="1.8"/>
+    <text x="342" y="124" text-anchor="middle" font-size="10.5" font-weight="700" fill="#17385c">Experiment CSVs (8/8)</text>
+    <text x="342" y="139" text-anchor="middle" font-size="9" fill="#3a526c">anylogic_model/exports/</text>
+    <text x="342" y="153" text-anchor="middle" font-size="8.5" fill="#3a526c">193 calibrated 21-col runs</text>
+
+    <!-- Box 5: Streamlit Dashboard -->
+    <rect x="512" y="40" width="170" height="96" rx="6" fill="#003366" stroke="#002244" stroke-width="2"/>
+    <text x="597" y="64" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4. Streamlit Dashboard</text>
+    <text x="597" y="81" text-anchor="middle" font-size="9" fill="#cbe3fb">http://localhost:8501</text>
+    <text x="597" y="96" text-anchor="middle" font-size="9" fill="#cbe3fb">5 Interactive Tabs</text>
+    <text x="597" y="111" text-anchor="middle" font-size="8.5" font-weight="700" fill="#f4c152">Illia (Operations Command)</text>
+    <text x="597" y="126" text-anchor="middle" font-size="8" fill="#a8ccf0">Read-only analytics + live Tab 4</text>
+
+    <!-- Arrows: Live Path (Green) -->
+    <line x1="168" y1="45" x2="251" y2="45" stroke="#198754" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <text x="210" y="38" text-anchor="middle" font-size="8" font-weight="700" fill="#198754">POST /anylogic/update</text>
+    <line x1="430" y1="50" x2="508" y2="70" stroke="#198754" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <text x="472" y="46" text-anchor="middle" font-size="8" font-weight="700" fill="#198754">GET /api/robots</text>
+    <text x="472" y="56" text-anchor="middle" font-size="7.5" fill="#198754">(Tab 4 LIVE)</text>
+
+    <!-- Arrows: Saved Analytics Path (Blue) -->
+    <line x1="168" y1="75" x2="251" y2="122" stroke="#004e98" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#arrowBlue)"/>
+    <text x="206" y="108" text-anchor="middle" font-size="7.5" fill="#004e98">5 experiments</text>
+    <line x1="430" y1="130" x2="508" y2="108" stroke="#004e98" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+    <text x="472" y="135" text-anchor="middle" font-size="7.5" fill="#004e98">Tabs 1, 2, 3, 5</text>
+    <line x1="168" y1="145" x2="508" y2="124" stroke="#d98200" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#arrowBlue)"/>
+    <text x="342" y="171" text-anchor="middle" font-size="7.5" font-weight="600" fill="#9c5d00">RL JSONs &amp; Q-table &rarr; Tabs 2 &amp; 5</text>
+  </svg>
+</div>
+
+<ul>
+  <li><strong>Path A — Live Real-Time Telemetry (Green):</strong> AnyLogic sends live robot, drone, and student coordinates to the 3D Digital Twin (<span class="mono">POST /api/anylogic/update</span>). The dashboard's <strong>Tab 4</strong> polls <span class="mono">GET http://localhost:3000/api/robots</span> every 2 seconds to display live fleet health and cargo.</li>
+  <li><strong>Path B — Calibrated Experiment Analytics (Blue/Amber):</strong> <strong>Tabs 1, 2, 3, and 5</strong> read Ricardo's 8 calibrated AnyLogic CSV files (<span class="mono">anylogic_model/exports/</span>) and Jordan's 3 RL files (<span class="mono">rl_models/</span>), covering 193 completed 30-day simulation runs.</li>
+</ul>
+
+<div class="kpi-grid">
+  <div class="kpi-box">
+    <div class="kpi-label">Optimal Fleet</div>
+    <div class="kpi-val">3 AMRs &bull; 2 Pads</div>
+    <div class="kpi-sub">40% batch fill &bull; $4,855/mo</div>
+  </div>
+  <div class="kpi-box">
+    <div class="kpi-label">Monte Carlo (N=100)</div>
+    <div class="kpi-val">100.0% SLA</div>
+    <div class="kpi-sub">0 late items in all 100 runs</div>
+  </div>
+  <div class="kpi-box">
+    <div class="kpi-label">Campus Calibration</div>
+    <div class="kpi-val">3.9m / 7.1m</div>
+    <div class="kpi-sub">Observed: 4.0m / 7.0m (err 0.018)</div>
+  </div>
+  <div class="kpi-box">
+    <div class="kpi-label">RL Distance Saved</div>
+    <div class="kpi-val">&minus;54% km</div>
+    <div class="kpi-sub">PPO 302 km vs FIFO 654 km</div>
+  </div>
+</div>
+
+<h2>2. Left Sidebar: Control Panel &amp; Data Status</h2>
+<div class="card">
+  <div class="card-title">How the Sidebar Works <span class="badge badge-blue">Controls Tab 1</span></div>
+  <ul>
+    <li><strong>Scenario Sliders</strong> (<em>Courier robots</em>, <em>Charging pads</em>, <em>Batch fill %</em>, <em>Amazon volume &lambda;</em>): Do <strong>not</strong> alter a live AnyLogic run; instead, they look up the closest real calibrated run among the 193 saved runs and compute a regression <em>what-if estimate</em> for values between runs.</li>
+    <li><strong>Cost Assumptions:</strong> Default pricing is <strong>$35/robot-day</strong>, <strong>$5/late item</strong>, and <strong>$0.25/item-hour waiting</strong> (plus battery energy). Adjusting these sliders immediately re-prices every run across the dashboard.</li>
+    <li><strong>Data Status Banner:</strong> Green badge <span class="mono">AnyLogic files: 8/8 &bull; RL files: 3/3</span> confirms final calibrated 21-column exports are active. If you finish a fresh local AnyLogic run, <span class="mono">campus_courier/output/</span> automatically appears in the Data Sources picker.</li>
+  </ul>
+</div>
+
+<div class="page-break"></div>
+
+<h2>3. Tab-by-Tab Dashboard Walkthrough</h2>
+
+<div class="card">
+  <div class="card-title">Tab 1: Operational KPIs &mdash; "How is the fleet performing day-to-day?" <span class="badge badge-blue">Saved CSVs</span></div>
+  <ul>
+    <li><strong>Top KPI Cards:</strong> Displays the closest real AnyLogic run matching your sidebar sliders: <em>Avg hours to locker</em> (time from vendor drop to building locker), <em>Same-day %</em>, <em>Late items</em>, <em>Battery per robot-day</em>, <em>Monthly cost</em>, and <em>Robot km</em>.</li>
+    <li><strong>What-If Estimator:</strong> A regression model fit to all 193 runs that estimates KPIs for exact slider combinations between tested grid points.</li>
+    <li><strong>Fleet &amp; Volume Trade-Offs + Daily Trend:</strong> Visualizes how adding robots or increasing Amazon volume (&lambda;) impacts wait time and cost, plus the 30-day arrivals vs. deliveries trend from <span class="mono">daily_kpis.csv</span>.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <div class="card-title">Tab 2: AI Policy Comparison &mdash; "Which dispatch brain is smartest?" <span class="badge badge-amber">RL + AnyLogic</span></div>
+  <p>Compares all <strong>4 dispatch policies</strong> side-by-side using both Jordan's Python training curves (<span class="mono">ppo_results.json</span>, <span class="mono">q_learning_results.json</span>, <span class="mono">q_table.csv</span>) and Ricardo's in-AnyLogic comparison runs (<span class="mono">exp_compare_runs.csv</span>):</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Policy</th>
+        <th>How It Decides</th>
+        <th>Avg Wait</th>
+        <th>Same-Day %</th>
+        <th>Robot km</th>
+        <th>Monthly Cost</th>
+        <th>Key Takeaway</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>0: Baseline (FIFO)</strong></td>
+        <td>Dispatch immediately when mail arrives</td>
+        <td>0.7 hr</td>
+        <td>100.0% (0 late)</td>
+        <td>653.7 km</td>
+        <td>$7,775</td>
+        <td>Fastest wait, but highest wear &amp; half-empty trips</td>
+      </tr>
+      <tr>
+        <td><strong>1: Batching</strong></td>
+        <td>Hold until cargo reaches batch fill %</td>
+        <td>1.9 hr</td>
+        <td>100.0% (0 late)</td>
+        <td>438.7 km</td>
+        <td>$10,125</td>
+        <td>Cuts driving 33%, but long wait raises cost</td>
+      </tr>
+      <tr>
+        <td><strong>2: Q-Learning (RL)</strong></td>
+        <td>Tabular RL over queue &amp; battery state</td>
+        <td>1.2 hr</td>
+        <td>100.0% (0 late)</td>
+        <td>338.6 km</td>
+        <td>$8,694</td>
+        <td>Cuts driving ~48% while keeping 0 late items</td>
+      </tr>
+      <tr>
+        <td><strong>3: PPO (Deep RL)</strong></td>
+        <td>Neural-network policy trained in Gym</td>
+        <td>1.2 hr</td>
+        <td>99.6% (29 late)</td>
+        <td>302.4 km</td>
+        <td>$8,944</td>
+        <td>Lowest driving (&minus;54% vs FIFO); high efficiency</td>
+      </tr>
+    </tbody>
+  </table>
+  <p><strong>Charts to inspect:</strong> <em>Training Learning Curves</em> (reward rising &amp; SLA violations dropping over episodes) and the <em>Q-Table Heatmap</em> (shows the exact dispatch vs. hold/charge rule Q-Learning discovered for every queue/battery combination).</p>
+</div>
+
+<div class="card">
+  <div class="card-title">Tab 3: AnyLogic Experiments &mdash; "How do we prove our model is trustworthy?" <span class="badge badge-blue">5 Sub-Tabs</span></div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:18%;">Sub-Tab</th>
+        <th style="width:32%;">Engineering Question</th>
+        <th>Verified Result in Our Calibrated Data</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Optimization</strong></td>
+        <td>What is the lowest-cost fleet that maintains 100% same-day SLA?</td>
+        <td><strong>3 robots, 2 charging pads, 40% batch fill</strong> achieves <strong>$4,855/mo</strong>, <strong>0.8 hr</strong> avg wait, <strong>100% same-day</strong>, <strong>0 late items</strong> (shown on Pareto front &amp; heatmap).</td>
+      </tr>
+      <tr>
+        <td><strong>Monte Carlo</strong></td>
+        <td>Is performance reliable across random days (not one lucky seed)?</td>
+        <td>Across <strong>N = 100</strong> independent 30-day runs: <strong>100.0% same-day in every run</strong> (0 late items), mean cost <strong>$8,733 &plusmn; $688</strong>, mean wait <strong>1.19 &plusmn; 0.35 hr</strong>.</td>
+      </tr>
+      <tr>
+        <td><strong>Sensitivity</strong></td>
+        <td>Where does the system break under higher demand or battery drain?</td>
+        <td>Sweeps Amazon parcel volume (&lambda;) and battery discharge rates (<span class="mono">exp_sensitivity_battery.csv</span>) to identify when extra robots/pads are required.</td>
+      </tr>
+      <tr>
+        <td><strong>Calibration</strong></td>
+        <td>Does our model match real MDC North Campus walking times?</td>
+        <td>Real stopwatch checks (Bldg 3 &rarr; Bldg 1): <strong>4.0 min quiet / 7.0 min rush</strong>. Calibrated fit (<span class="mono">meters_per_unit=49.2</span>, <span class="mono">crowd_impact=0.449</span>): <strong>3.9 min / 7.1 min</strong> (error = <strong>0.018</strong>).</td>
+      </tr>
+      <tr>
+        <td><strong>Compare Runs</strong></td>
+        <td>How do all 4 policies behave inside the full AnyLogic model?</td>
+        <td>Side-by-side multi-metric profile comparing FIFO, Batching, Q-Learning, and PPO on identical campus traffic.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="card green">
+  <div class="card-title">Tab 4: 3D Digital Twin &mdash; "What is happening on campus right now?" <span class="badge badge-green">LIVE TELEMETRY</span></div>
+  <ul>
+    <li><strong>The Only Live Real-Time Tab:</strong> Polls your 3D Digital Twin server at <span class="mono">GET http://localhost:3000/api/robots</span> (click <em>Refresh now</em> or enable <em>Auto-refresh every 2s</em>).</li>
+    <li><strong>Mode Detection:</strong> Shows <span class="mono">Online (browser simulation)</span> when only the 3D web app is running, and flips automatically to <span class="mono">Online (AnyLogic-driven)</span> as soon as AnyLogic streams live updates.</li>
+    <li><strong>Seeing All 10 Units (AMRs + Drones):</strong> By default, <em>Courier robots only (AMR)</em> shows <span class="mono">AMR-01</span>&ndash;<span class="mono">AMR-06</span>. <strong>Uncheck that box</strong> to see all <strong>10 active units</strong>, including the 3 urgent aerial drones (<span class="mono">UAV-01</span> SkyWatcher, <span class="mono">UAV-02</span> AeroCourier-2, <span class="mono">UAV-03</span> PerimeterEye-3) and <span class="mono">HUM-01</span> Unitree G1.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <div class="card-title">Tab 5: Executive Report &mdash; "The 60-Second Leadership Summary" <span class="badge badge-blue">Auto-Generated</span></div>
+  <ul>
+    <li><strong>Computed Findings &amp; Recommendations:</strong> Dynamically calculated from the loaded CSV and RL files (no hardcoded numbers), summarizing optimal fleet sizing, calibration accuracy, and RL mileage savings.</li>
+    <li><strong>System Architecture &amp; Data Provenance:</strong> Displays the end-to-end architecture diagram and a provenance table listing every file, row count, and teammate owner.</li>
+  </ul>
+</div>
+
+<div class="page-break"></div>
+
+<h2>4. Quick-Start Guide: Running the Full Live Stack</h2>
+<p>Any teammate can test the complete integrated prototype (12-building A* collision-free OSM walkways, keep-right sidewalk lanes, 6 AMRs, 3 urgent UAV drones, RL outputs, and 5-tab live dashboard) from branch <span class="mono">jorge/campus-drones-prototype</span>:</p>
+
+<div class="code-block"># 1. Switch to the integrated prototype branch
+git fetch origin
+git checkout jorge/campus-drones-prototype
+
+# 2. Terminal 1 — Start the 3D Digital Twin (http://localhost:3000)
+cd digital_twin_app
+npm install
+npm start
+
+# 3. Terminal 2 — Start the Streamlit Dashboard (http://localhost:8501)
+cd dashboard
+pip install -r requirements.txt
+streamlit run app.py</div>
+
+<ol>
+  <li>Open <strong>AnyLogic 8.9</strong> &rarr; open <span class="mono">anylogic_model/campus_courier/MDC_Campus_Courier.alp</span> &rarr; press <strong>F7 (Build)</strong> &rarr; click <strong>Run (Simulation)</strong> (<span class="mono">enableTwinBridge</span> is enabled by default).</li>
+  <li>Open <strong><span class="mono">http://localhost:3000</span></strong> and select <strong>MDC North Campus (OSM CAD)</strong> to watch the 6 AMRs, 3 UAV drones, and students navigate around all 3D buildings in <strong>AnyLogic LIVE</strong> mode.</li>
+  <li>Open <strong><span class="mono">http://localhost:8501</span></strong> &rarr; click <strong>Tab 4 (3D Digital Twin)</strong> &rarr; uncheck <em>Courier robots only (AMR)</em> &rarr; enable <em>Auto-refresh every 2s</em> to watch live telemetry stream across all 10 units.</li>
+</ol>
+
+<h2>5. Team Ownership &amp; Component Reference</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Team Member</th>
+      <th>Primary Component</th>
+      <th>Key Files / Endpoints</th>
+      <th>Where It Appears in Dashboard</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Ricardo</strong></td>
+      <td>AnyLogic Multi-Method Model (DES + ABM) &amp; 5 Calibrated Experiments</td>
+      <td><span class="mono">anylogic_model/campus_courier/</span><br/><span class="mono">anylogic_model/exports/*.csv</span></td>
+      <td>Tabs 1, 2, 3, and 5 (193 calibrated runs)</td>
+    </tr>
+    <tr>
+      <td><strong>Jordan</strong></td>
+      <td>Gymnasium RL Environment, Q-Learning &amp; PPO Policies</td>
+      <td><span class="mono">rl_models/ppo_results.json</span><br/><span class="mono">rl_models/q_learning_results.json</span><br/><span class="mono">rl_models/q_table.csv</span></td>
+      <td>Tabs 2 and 5 (learning curves &amp; Q-table)</td>
+    </tr>
+    <tr>
+      <td><strong>Jorge</strong></td>
+      <td>3D Digital Twin (OSM CAD), Live Bridge, 12-Bldg A* Walkways &amp; 3 UAV Drones</td>
+      <td><span class="mono">digital_twin_app/</span> (<span class="mono">localhost:3000</span>)<br/><span class="mono">GET /api/robots</span> &bull; <span class="mono">POST /api/anylogic/update</span></td>
+      <td>Tab 4 (Live 3D Twin telemetry) &amp; Tab 5</td>
+    </tr>
+    <tr>
+      <td><strong>Illia</strong></td>
+      <td>5-Tab Streamlit Operations &amp; Analytics Dashboard</td>
+      <td><span class="mono">dashboard/app.py</span>, <span class="mono">data.py</span>, <span class="mono">styles.py</span> (<span class="mono">localhost:8501</span>)</td>
+      <td>All 5 Tabs + Sidebar + Blueprint Theme</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="footer">
+  <span>MDC North Campus Mail Robots &bull; Simulation for Applied AI</span>
+  <span>Generated from calibrated exports on branch jorge/campus-drones-prototype</span>
+</div>
+
+</body>
+</html>
