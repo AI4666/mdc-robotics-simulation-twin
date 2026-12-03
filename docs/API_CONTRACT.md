@@ -164,7 +164,7 @@ Response schema for `GET /api/robots`:
 4. Start Streamlit (`streamlit run app.py` in `dashboard/`) on `http://localhost:8501` and verify Tab 2 loads the RL JSON results, Tab 3 loads AnyLogic exports (when present), and Tab 4 displays live `/api/robots` telemetry (plus clean offline fallback when port `3000` is stopped).
 
 ### Mandatory Individual Module 4 Lesson 1 (Stages 1–3) `.zip` Checklist
-- [ ] Jorge A Mendoza
+- [x] Jorge A Mendoza (`submissions/module4_member_zips/Jorge_Mendoza_Module4_Lesson1_Stages_1_2_3.zip`)
 - [ ] Ricardo Molina Gonzalez
 - [ ] Jordan Gonzalez
 - [ ] Illia Shybanov
