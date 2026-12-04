@@ -4360,7 +4360,9 @@ function updateSimulation(delta) {
     // AMR IDLE AUTO-RETURN TO ASSIGNED HOME DOCK (BAY 1-6)
     // ============================================================
     // When an AMR is idle with no active delivery orders, it automatically returns to its designated dock
-    if (r.type === 'amr' && !r.currentOrder && !r.isManualDrive && !r.isReturningToCharge && !r.isAutoUndocking) {
+    const isUserFloorOrBldgMission = r.isCustomMission && !r.isReturningHome && !r.hasArrivedMission &&
+      (!r.missionStationName || (!r.missionStationName.includes('Bay') && !r.missionStationName.includes('Dock')));
+    if (r.type === 'amr' && !r.currentOrder && !r.isManualDrive && !r.isReturningToCharge && !r.isAutoUndocking && !isUserFloorOrBldgMission) {
       const dockKey = r.homeDockKey || ('dock' + (parseInt(r.id.split('-')[1]) || 1));
       const dockStation = (labStations && labStations[dockKey]) ? labStations[dockKey] : null;
       if (dockStation) {
@@ -4391,12 +4393,10 @@ function updateSimulation(delta) {
           return;
         } else {
           // Away from dock with no active delivery:
-          // Unless the user manually dispatched this AMR to another destination that it hasn't reached yet,
-          // automatically route it directly back to its assigned Home Dock!
+          // Automatically route it directly back to its assigned Home Dock!
           const alreadyHeadingHome = r.isCustomMission && Math.hypot(targetPos.x - dockStation.pos.x, targetPos.z - dockStation.pos.z) < 0.1;
-          const isUserCustomMission = r.isCustomMission && !r.isReturningHome && !r.hasArrivedMission && r.missionStationName && !r.missionStationName.includes('Bay') && !r.missionStationName.includes('Dock');
 
-          if (!alreadyHeadingHome && !isUserCustomMission) {
+          if (!alreadyHeadingHome) {
             r.isReturningHome = true;
             r.heldBy = null;
             r.heldTime = 0;
