@@ -3536,6 +3536,9 @@ function applyAnyLogicUpdate(data) {
     const targetY = Number.isFinite(up.y) ? up.y : r.position.y;
     if (!r.anylogic) {
       // take the robot over: drop its own mission and appear where AnyLogic has it
+      if (!Number.isFinite(r._browserSpeed) || r._browserSpeed <= 0) {
+        r._browserSpeed = (Number.isFinite(r.speed) && r.speed > 0) ? r.speed : (r.type === 'drone' ? 1.2 : 1.1);
+      }
       r.anylogic = true;
       r.isDetouring = false;
       r.detourWaypoints = null;
@@ -3611,6 +3614,7 @@ function checkAnyLogicTimeout() {
     if (!r.anylogic) return;
     r.anylogic = false;
     r.alTarget = null;
+    r.speed = (Number.isFinite(r._browserSpeed) && r._browserSpeed > 0) ? r._browserSpeed : (r.type === 'drone' ? 1.2 : 1.1);
     r.status = 'Standby (AnyLogic stopped)';
   });
   if (pedestrianSwarm) pedestrianSwarm.clearExternal();
