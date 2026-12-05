@@ -9,7 +9,7 @@ Each team member must drop their completed **Module 4 Lesson 1 (Stages 1–3)** 
 - [x] **Jorge A Mendoza** — `Jorge_Mendoza_Module4_Lesson1_Stages_1_2_3.zip`
 - [x] **Ricardo Molina Gonzalez** — `Ricardo_Molina_Module4_Lesson1_Stages_1_2_3.zip`
 - [ ] **Jordan Gonzalez** — `Jordan_Gonzalez_Module4_Lesson1_Stages_1_2_3.zip`
-- [ ] **Illia Shybanov** — `Illia_Shybanov_Module4_Lesson1_Stages_1_2_3.zip`
+- [x] **Illia Shybanov** — `Illia_Shybanov_Module4_Lesson1_Stages_1_2_3.zip`
 
 ## How to Add Your Zip to `main`
 
