@@ -40,10 +40,11 @@ mdc-robotics-simulation-twin/
 │   └── build_campus_courier.py, alp_xml.py, alp_draw.py, pml_templates.xml   # one-time scaffold scripts
 ├── anylogic_model/exports/            # experiment CSV exports for the dashboard (docs/API_CONTRACT.md §4)
 ├── digital_twin_app/                  # 3D digital twin, Node.js + Three.js, port 3000 (Jorge; AnyLogic mode by Ricardo)
-├── rl_models/                         # RL training (Jordan): still the Option 1 env, to be rebuilt for Option 2
-├── dashboard/                         # Streamlit dashboard (Illia): still Option 1 content, to be rebuilt
+├── rl_models/                         # Option 2 Campus Courier RL training: Q-learning & PPO (Jordan)
+├── dashboard/                         # 5-tab Streamlit analytics dashboard with Blueprint UI & 23 tests (Illia)
 ├── docs/API_CONTRACT.md               # Jorge's REST/JSON contract for the 3 live bridges
-├── docs/                              # problem statements + Option 2 expanded proposal; final report & slides (to rewrite for Option 2, Issue #4)
+├── docs/                              # problem statements, proposal, final report, 14-slide presentation & integration guide
+├── submissions/                       # all 4 Module 4 Lesson 1 member zips & peer evaluations
 ├── archive/option1_lab/               # old Option 1 lab model and documents (not used)
 ├── HANDOFF.md                         # team handoff: tasks, data contracts, how to run everything
 └── RICARDO_README.md                  # Ricardo's completed work and future work
@@ -69,8 +70,13 @@ In AnyLogic, tick **enableTwinBridge** in the Simulation experiment and run it. 
 **"AnyLogic LIVE"** banner, the robots and students follow the model, and the **⏩ speed bar** (bottom right) changes AnyLogic's run speed.
 See [`docs/API_CONTRACT.md`](docs/API_CONTRACT.md) for the exact REST endpoints, valid robot IDs, 3D coordinates, and RL JSON schema.
 
-### 3. RL training and dashboard
-See [`HANDOFF.md`](HANDOFF.md). Both are being rebuilt for Option 2.
+### 3. Streamlit dashboard & RL training
+```bash
+cd dashboard
+pip install -r requirements.txt
+streamlit run app.py   # http://localhost:8501
+```
+Trained Q-learning and PPO policies (`rl_models/q_table.csv`, `rl_models/ppo_policy.json`, `rl_models/ppo_results.json`) are already exported and loaded by both AnyLogic and the dashboard. See [`HANDOFF.md`](HANDOFF.md) and [`dashboard/README.md`](dashboard/README.md) for details.
 
 ---
 
@@ -80,12 +86,12 @@ See [`HANDOFF.md`](HANDOFF.md). Both are being rebuilt for Option 2.
 |---|---|
 | Multi-method DES + ABM in AnyLogic | Mailroom flowchart (Source → Service with 3 clerks → Sink) + `Rover` and `Walker` agents |
 | 5 experiments | Optimization, Compare Runs, Monte Carlo, Sensitivity, Calibration (all in the `.alp`, with charts) |
-| RL: Q-learning vs. PPO | Q-learning inside the model (`dispatchPolicy = 2`); PPO: Jordan (`dispatchPolicy = 3` hook) |
+| RL: Q-learning vs. PPO | Q-learning (`dispatchPolicy = 2`) and PPO (`dispatchPolicy = 3`) trained in `rl_models/` and running inside AnyLogic |
 | 3D animation | `digital_twin_app/` following AnyLogic live |
 | Streamlit dashboard | `dashboard/` (Illia) reading the CSV outputs |
 
 ## Submission checklist
 * [x] Evidence of work started submitted.
-* [ ] Evidence of work finished + peer grading forms.
-* [ ] Individual Module 4 Lesson 1 (Stages 1–3) zips from each member.
-* [ ] Final Canvas zip: `.alp` model, slides, 2–3 page report, dashboard + RL training files, member zips, AI use statement.
+* [x] Evidence of work finished + peer grading forms (`submissions/peer_evaluations/`).
+* [x] Individual Module 4 Lesson 1 (Stages 1–3) zips from each member (`submissions/module4_member_zips/`).
+* [x] Final Canvas zip: `.alp` model, slides, 2–3 page report, dashboard + RL training files, member zips, AI use statement.
